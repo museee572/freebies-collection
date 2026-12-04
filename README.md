@@ -10,6 +10,6 @@
 | SiliconFlow（硅基流动） | 注册及实名认证赠 ¥16，兼容主流国产大模型、部分免费额度 | 2026-12-31 | [官网](https://cloud.siliconflow.cn/i/votJKqZO) |
 | Perplexity API | 部分新账户一次性 $10 额度（添加后 60 天过期），无需订阅 Pro 即可用 API | 2026-12-15（免费模型） | [活动说明](https://www.perplexity.ai/help-center/en/articles/10354847-api-payment-and-billing) |
 | VPN07 | 优惠券 `VPN07VPN07`，9.9 元套餐实付 1 元，解锁 70+ 国家/地区 | — | [注册](https://vpn07.com/index.html#/register?code=THPAgnZc) |
-| Manus AI | AI 音乐生成器、视频生成与处理、Wide Research 深度调研 | 2026-12-07 23:00 | [活动页](https://manus.im/zh-cn/events/mexico-app-of-the-day-202612) |
+| Manus AI | 活动送 100,000 积分；AI 音乐生成器、视频生成与处理、Wide Research 深度调研 | 2026-12-07 23:00 | [活动页](https://manus.im/zh-cn/events/mexico-app-of-the-day-202612) |
 
 <sub>注：部分链接为邀请链接；活动信息以官方页面为准，可能随时结束或调整。</sub>
