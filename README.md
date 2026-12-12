@@ -13,5 +13,6 @@
 | Manus AI | 活动送 100,000 积分；AI 音乐生成器、视频生成与处理、Wide Research 深度调研 | 2026-12-07 23:00 | [活动页](https://manus.im/zh-cn/events/mexico-app-of-the-day-202612) |
 | ola.cv | .cv 域名注册（佛得角 ccTLD），7 位以上域名 $10，首次下单优惠码 `HAXIN26` 减 $10，首年免费，不用绑卡；7 位以下溢价 | 长期 | [官网](https://www.ola.cv/) |
 | Keenable | 学术计划：学生、教职员工和大学研究人员每月免费 100,000 额度（约 $400），Search、Fetch、SELECT、Monitors 通用，非商业研究与教学，需学校邮箱申请；普通账号每月也有 100,000 次免费请求，不用绑卡 | 长期 | [学术计划](https://keenable.ai/edu) |
+| SearchApi | 搜索引擎结果数据接口（SERP API），支持 Google、Bing、Amazon、YouTube、Google AI Mode 等，免费注册送 100 次请求额度，无需信用卡 | 长期 | [官网](https://www.searchapi.io/) |
 
 <sub>注：部分链接为邀请链接；活动信息以官方页面为准，可能随时结束或调整。</sub>
