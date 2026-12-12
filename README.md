@@ -18,5 +18,6 @@
 | 故梦吖 API | 免费数据接口平台，33 类 API：热搜榜（百度/微博/抖音/知乎）、天气、IP 查询、壁纸、二维码、翻译等，开放接口调用与 APPKEY 访问 | 长期 | [官网](https://www.gmya.net/api) |
 | Replicas | 云端编码 Agent 沙箱（Claude Code、Codex、Cursor 等跑在隔离 Linux VM），新组织送 $100 用量、无需绑卡、无时间限制；模型费用不含，需自带 Claude/OpenAI 账号或 API key | 长期 | [定价页](https://replicas.dev/pricing) |
 | Parallel | 面向 AI Agent 的网页搜索与研究 API（Search、Extract、Task、Monitor 等），每月最多 5,000 次请求免费，注册最高送 $80 奖励、每月 $5 免费额度，初创企业可申请最高 $250 credits | 长期 | [定价页](https://parallel.ai/pricing) |
+| Empero | 德国人工智能研究实验室，不定期上线免费模型灰度测试 | 长期 | [官网](https://empero.org/) |
 
 <sub>注：部分链接为邀请链接；活动信息以官方页面为准，可能随时结束或调整。</sub>
