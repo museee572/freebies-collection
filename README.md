@@ -15,5 +15,6 @@
 | Keenable | 学术计划：学生、教职员工和大学研究人员每月免费 100,000 额度（约 $400），Search、Fetch、SELECT、Monitors 通用，非商业研究与教学，需学校邮箱申请；普通账号每月也有 100,000 次免费请求，不用绑卡 | 长期 | [学术计划](https://keenable.ai/edu) |
 | SearchApi | 搜索引擎结果数据接口（SERP API），支持 Google、Bing、Amazon、YouTube、Google AI Mode 等，免费注册送 100 次请求额度，无需信用卡 | 长期 | [官网](https://www.searchapi.io/) |
 | Firecrawl | 网页搜索、抓取与交互 API，免费档每月 1,000 credits（约抓 1,000 页），不用绑卡 | 长期 | [官网](https://www.firecrawl.dev/) |
+| 故梦吖 API | 免费数据接口平台，33 类 API：热搜榜（百度/微博/抖音/知乎）、天气、IP 查询、壁纸、二维码、翻译等，开放接口调用与 APPKEY 访问 | 长期 | [官网](https://www.gmya.net/api) |
 
 <sub>注：部分链接为邀请链接；活动信息以官方页面为准，可能随时结束或调整。</sub>
