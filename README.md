@@ -25,4 +25,21 @@
 | Google Cloud（GCP） | 新账号送 $300 额度（90 天）；Always Free 每月 1 台 e2-micro 小机（美国区）+ 30GB 磁盘。需绑卡，出站流量免费额度小 | 长期 | [免费套餐](https://cloud.google.com/free) |
 | AWS | 新账号送 $100 额度、探索服务再得最高 $100，Free plan 6 个月；30+ 服务 Always Free 限额。额度用完或到期需升级付费计划 | 长期 | [免费套餐](https://aws.amazon.com/free/) |
 
+| Apply.build | 免费构建部署 GitHub 应用：0.5 vCPU、512MB 内存、5GB 存储，免卡 | 长期 | [官网](https://apply.build/pricing) |
+| DCDeploy | 支持 Docker 等部署，提供免费实例（1 核 512MB 起），每月 1TB 出站流量免费 | 长期 | [官网](https://dcdeploy.com/pricing) |
+| Railway | 免费档每月 $5 用量额度，免卡，支持临时邮箱注册；单服务最高 1 vCPU/512MB，空闲休眠，含数据库 | 长期 | [官网](https://railway.com/pricing) |
+| Hugging Face | 免卡，免费 Spaces 托管模型/数据集/应用（CPU 基础档），另有免费推理额度 | 长期 | [官网](https://huggingface.co/) |
+| Clever Cloud | 欧洲 PaaS，自动部署+自动扩缩；注册送免费额度免卡，开发版 PostgreSQL 免费 | 长期 | [官网](https://www.clever.cloud/pricing) |
+| SnapDeploy | 支持 Docker 部署，免费 4 个容器（0.25 vCPU/512MB），每月 100 小时，免卡，空闲 15 分钟休眠 | 长期 | [官网](https://snapdeploy.dev/pricing) |
+| Ampt | 在 AWS 上构建/部署 JS 应用，免费 Preview 档每月 50,000 次调用 | 长期 | [官网](https://getampt.com/pricing) |
+| Choreo（WSO2） | AI 原生开发者平台，免费档 5 个组件 + 每月 $100 额度 | 长期 | [官网](https://wso2.com/choreo/) |
+| DomCloud | 基于 Linux 的托管，支持 GitHub CI/CD、SSH、MariaDB/Postgres；免费版 1GB 存储、每月 1GB 流量 | 长期 | [官网](https://domcloud.co) |
+| Flightcontrol（Ravion） | 通过 Git 推送部署到你自己的 AWS 账号，单人免费（无限项目/部署，AWS 资源费自付） | 长期 | [官网](https://flightcontrol.dev/pricing) |
+| Northflank | 部署微服务/定时任务/托管 DB；免费 Sandbox 每月 $20 资源（2 服务+2 任务+1 数据库），不休眠，需绑卡验证 | 长期 | [官网](https://northflank.com/pricing) |
+| PikaPods | 开源应用一站式托管，注册送 $5 额度免卡，应用 $1.80/月起 | 长期 | [官网](https://www.pikapods.com/) |
+| Gigalixir | Elixir/Phoenix 托管，免费 1 个不休眠实例 + 免费 PostgreSQL（限 2 连接/1 万行），注册需绑卡验证不扣费 | 长期 | [官网](https://gigalixir.com/) |
+| Cloady | 应用与数据库托管，免费工作区 0.5 vCPU/1GB/5GB + 每月 10GB 出站流量，免卡（部分区域） | 长期 | [官网](https://cloady.com/) |
+
+| Fly.io | 免费档每月 $5 用量（需绑卡验证，超额自动转按量付费，注意设限）；免卡先得 $1 额度（7 天）；最多 3 台 Machines | 长期 | [官网](https://fly.io/pricing) |
+
 <sub>注：部分链接为邀请链接；活动信息以官方页面为准，可能随时结束或调整。</sub>
