@@ -21,5 +21,8 @@
 | Empero | 德国人工智能研究实验室，不定期上线免费模型灰度测试 | 长期 | [官网](https://empero.org/) |
 | 开放传神（OpenCSG） | 注册送 ¥30、报名黑客松送 ¥20、实名认证送 ¥30，到手接近 ¥100；支持国产大模型 | 长期 | [活动页](https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?invite=eEK-jfFmbCRJw37VlOnmyg) |
 | TokenRouter | API 网关（158 个模型一个入口，OpenAI 兼容）；`deepseek/deepseek-v4.1-flash-1017-free` 输入输出全免费，注册免卡，零余额并发 5，免费容量有限、稳定性不保证 | 限时（无结束日期） | [官网](https://www.tokenrouter.com/) |
+| Oracle Cloud（甲骨文云） | Always Free 永久免费：ARM 2 OCPU/12GB + 2 台 AMD 小机、200GB 存储、每月 10TB 出站流量；另送 $300 试用额度（30 天）。需绑卡，ARM 容量常缺货，长期低利用率可能回收 | 长期 | [免费套餐](https://www.oracle.com/cloud/free/) |
+| Google Cloud（GCP） | 新账号送 $300 额度（90 天）；Always Free 每月 1 台 e2-micro 小机（美国区）+ 30GB 磁盘。需绑卡，出站流量免费额度小 | 长期 | [免费套餐](https://cloud.google.com/free) |
+| AWS | 新账号送 $100 额度、探索服务再得最高 $100，Free plan 6 个月；30+ 服务 Always Free 限额。额度用完或到期需升级付费计划 | 长期 | [免费套餐](https://aws.amazon.com/free/) |
 
 <sub>注：部分链接为邀请链接；活动信息以官方页面为准，可能随时结束或调整。</sub>
