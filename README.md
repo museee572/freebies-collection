@@ -20,5 +20,6 @@
 | Parallel | 面向 AI Agent 的网页搜索与研究 API（Search、Extract、Task、Monitor 等），每月最多 5,000 次请求免费，注册最高送 $80 奖励、每月 $5 免费额度，初创企业可申请最高 $250 credits | 长期 | [定价页](https://parallel.ai/pricing) |
 | Empero | 德国人工智能研究实验室，不定期上线免费模型灰度测试 | 长期 | [官网](https://empero.org/) |
 | 开放传神（OpenCSG） | 注册送 ¥30、报名黑客松送 ¥20、实名认证送 ¥30，到手接近 ¥100；支持国产大模型 | 长期 | [活动页](https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?invite=eEK-jfFmbCRJw37VlOnmyg) |
+| TokenRouter | API 网关（158 个模型一个入口，OpenAI 兼容）；`deepseek/deepseek-v4.1-flash-1017-free` 输入输出全免费，注册免卡，零余额并发 5，免费容量有限、稳定性不保证 | 限时（无结束日期） | [官网](https://www.tokenrouter.com/) |
 
 <sub>注：部分链接为邀请链接；活动信息以官方页面为准，可能随时结束或调整。</sub>
