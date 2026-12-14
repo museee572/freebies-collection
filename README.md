@@ -9,7 +9,7 @@
 | Sophnet | 注册送 ¥100；可调用大模型、云算力，每日签到得 token | 长期 | [官网](https://www.sophnet.com?code=DBK7L9) |
 | SiliconFlow（硅基流动） | 注册及实名认证赠 ¥16，兼容主流国产大模型、部分免费额度 | 2026-12-31 | [官网](https://cloud.siliconflow.cn/i/votJKqZO) |
 | Perplexity API | 部分新账户一次性 $10 额度（添加后 60 天过期），无需订阅 Pro 即可用 API | 2026-12-15（免费模型） | [活动说明](https://www.perplexity.ai/help-center/en/articles/10354847-api-payment-and-billing) |
-| VPN07 | 优惠券 `VPN07VPN07`，9.9 元套餐实付 1 元，解锁 70+ 国家/地区 | 长期 | [注册](https://vpn07.com/index.html#/register?code=THPAgnZc) |
+| VPN07 | 十年老机场，精简可靠；本人稳定使用三年不失联。优惠券 `VPN07VPN07`，9.9 元套餐实付 1 元，解锁 70+ 国家/地区 | 长期 | [注册](https://vpn07.com/index.html#/register?code=THPAgnZc) |
 | Manus AI | 活动送 100,000 积分；AI 音乐生成器、视频生成与处理、Wide Research 深度调研 | 2026-12-07 23:00 | [活动页](https://manus.im/zh-cn/events/mexico-app-of-the-day-202612) |
 | ola.cv | .cv 域名注册（佛得角 ccTLD），7 位以上域名 $10，首次下单优惠码 `HAXIN26` 减 $10，首年免费，不用绑卡；7 位以下溢价 | 长期 | [官网](https://www.ola.cv/) |
 | Keenable | 学术计划：学生、教职员工和大学研究人员每月免费 100,000 额度（约 $400），Search、Fetch、SELECT、Monitors 通用，非商业研究与教学，需学校邮箱申请；普通账号每月也有 100,000 次免费请求，不用绑卡 | 长期 | [学术计划](https://keenable.ai/edu) |
