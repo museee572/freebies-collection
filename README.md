@@ -40,4 +40,12 @@
 | Cloady | 免费计算：0.5 vCPU / 1GB / 5GB，每月 10GB 出站流量，免卡（部分区域） | 长期 | [官网](https://cloady.com/) |
 | Fly.io | 免费计算：每月 $5 用量，最多 3 台 Machines，需绑卡（超额自动按量付费，注意设限）；免卡先得 $1（7 天） | 长期 | [官网](https://fly.io/pricing) |
 
+| NVIDIA NIM | 免费推理：开发者计划免费调用 160+ 模型端点，40 次/分钟、无日上限，免卡 | 长期 | [官网](https://build.nvidia.com/) |
+| Microsoft Azure | 免费计算：B1s 小机（1核1G）每月 750 小时免 12 个月，东京/香港线路好，每月约 100GB 出站流量；另送 $200 额度（30 天），需绑卡 | 长期 | [免费套餐](https://azure.microsoft.com/free/) |
+| Meta Model API | 注册送 $20 额度（Muse 系列模型），仅美国开发者 | 长期 | [官网](https://dev.meta.ai/) |
+| 阿里云百炼 | 新用户 70+ 模型各送 100 万 Token（合计 7000 万+），90 天有效，需实名；注意关自动付费 | 长期 | [官网](https://bailian.console.aliyun.com/) |
+| 火山方舟（豆包） | 每模型送 50 万 Token，Doubao-Lite 永久免费；安心体验模式默认关，记得手动开防欠费 | 长期 | [官网](https://www.volcengine.com/product/ark) |
+| Intel Tiber AI Cloud | 免费 Jupyter 笔记本（Gaudi/Max GPU 共享），免卡；实例需申请审核 | 长期 | [官网](https://ai.cloud.intel.com/) |
+| Qualcomm AI Hub | 免费端侧模型优化：编译/量化/云端真机测性能，优化模型免费下载 | 长期 | [官网](https://aihub.qualcomm.com/) |
+
 <sub>注：部分链接为邀请链接；活动信息以官方页面为准，可能随时结束或调整。</sub>
