@@ -39,7 +39,6 @@
 | Gigalixir | 免费计算：1 个不休眠实例 + 免费 PostgreSQL，Elixir/Phoenix 托管，需绑卡验证不扣费 | 长期 | [官网](https://gigalixir.com/) |
 | Cloady | 免费计算：0.5 vCPU / 1GB / 5GB，每月 10GB 出站流量，免卡（部分区域） | 长期 | [官网](https://cloady.com/) |
 | Fly.io | 免费计算：每月 $5 用量，最多 3 台 Machines，需绑卡（超额自动按量付费，注意设限）；免卡先得 $1（7 天） | 长期 | [官网](https://fly.io/pricing) |
-
 | NVIDIA NIM | 免费推理：开发者计划免费调用 160+ 模型端点，40 次/分钟、无日上限，免卡 | 长期 | [官网](https://build.nvidia.com/) |
 | Microsoft Azure | 免费计算：B1s 小机（1核1G）每月 750 小时免 12 个月，东京/香港线路好，每月约 100GB 出站流量；另送 $200 额度（30 天），需绑卡 | 长期 | [免费套餐](https://azure.microsoft.com/free/) |
 | Meta Model API | 注册送 $20 额度（Muse 系列模型），仅美国开发者 | 长期 | [官网](https://dev.meta.ai/) |
