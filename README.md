@@ -46,5 +46,9 @@
 | 火山方舟（豆包） | 每模型送 50 万 Token，Doubao-Lite 永久免费；安心体验模式默认关，记得手动开防欠费 | 长期 | [官网](https://www.volcengine.com/product/ark) |
 | Intel Tiber AI Cloud | 免费 Jupyter 笔记本（Gaudi/Max GPU 共享），免卡；实例需申请审核 | 长期 | [官网](https://ai.cloud.intel.com/) |
 | Qualcomm AI Hub | 免费端侧模型优化：编译/量化/云端真机测性能，优化模型免费下载 | 长期 | [官网](https://aihub.qualcomm.com/) |
+| You.com API | 网页搜索、内容提取与深度研究 API，注册送 $100 额度（$10 注册到账 + $90 验证后到账，60 天有效），不用绑卡；另有免 key MCP 每日 100 次 | 长期 | [创业者计划](https://you.com/startup-grant) |
+| Exa | 面向 AI Agent 的网页搜索 API，免费档每月 $10 额度 + $10 新手奖励（约 2,500 次 Lite 搜索/月），不用绑卡 | 长期 | [定价页](https://exa.ai/pricing) |
+| Steel | AI Agent 云浏览器基础设施，免费 Launch 档一次性送 $30 额度（浏览器 $0.10/小时），不用绑卡 | 长期 | [定价页](https://steel.dev/pricing) |
+| Nanonets | 文档数据提取/OCR 自动化，注册送 $50 额度、永不过期，不用绑卡 | 长期 | [定价页](https://nanonets.com/pricing) |
 
 <sub>注：部分链接为邀请链接；活动信息以官方页面为准，可能随时结束或调整。</sub>
