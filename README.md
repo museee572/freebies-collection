@@ -2,28 +2,47 @@
 
 报名就有的免费额度、优惠与福利整理，持续更新。
 
+## 搜索与抓取
+
 | 名称 | 说明 | 截止日期 | 链接 |
 | --- | --- | --- | --- |
-| pCloud | 欧洲网盘，送 3 个月 500G 空间 | 长期 | [活动页](https://page.pcloud.com/get500) |
+| Keenable | 学术计划：学生、教职员工和大学研究人员每月免费 100,000 额度（约 $400），Search、Fetch、SELECT、Monitors 通用，非商业研究与教学，需学校邮箱申请；普通账号每月也有 100,000 次免费请求，不用绑卡 | 长期 | [学术计划](https://keenable.ai/edu) |
+| SearchApi | 搜索引擎结果数据接口（SERP API），支持 Google、Bing、Amazon、YouTube、Google AI Mode 等，免费注册送 100 次请求额度，无需信用卡 | 长期 | [官网](https://www.searchapi.io/) |
+| Firecrawl | 网页搜索、抓取与交互 API，免费档每月 1,000 credits（约抓 1,000 页），不用绑卡 | 长期 | [官网](https://www.firecrawl.dev/) |
+| Parallel | 面向 AI Agent 的网页搜索与研究 API（Search、Extract、Task、Monitor 等），每月最多 5,000 次请求免费，注册最高送 $80 奖励、每月 $5 免费额度，初创企业可申请最高 $250 credits | 长期 | [定价页](https://parallel.ai/pricing) |
+| You.com API | 网页搜索、内容提取与深度研究 API，注册送 $100 额度（$10 注册到账 + $90 验证后到账，60 天有效），不用绑卡；另有免 key MCP 每日 100 次 | 长期 | [创业者计划](https://you.com/startup-grant) |
+| Exa | 面向 AI Agent 的网页搜索 API，免费档每月 $10 额度 + $10 新手奖励（约 2,500 次 Lite 搜索/月），不用绑卡 | 长期 | [定价页](https://exa.ai/pricing) |
+| TinyFish | 搜索与抓取 API，Search/Fetch 完全免费（30 次/分钟），新号送 $8 额度免卡；云浏览器 $0.002/分钟 | 长期 | [定价页](https://www.tinyfish.ai/pricing) |
+| Jina AI | Reader 单页转 Markdown（r.jina.ai 前缀），无 key 20 次/分钟；新 key 送 1000 万 token，搜索约 $0.5/千次 | 长期 | [官网](https://jina.ai/) |
+| PhantomJsCloud | 云端无头浏览器 API，渲染 JS 页面出 HTML/PDF/截图；免费约 500 页/天，免卡 | 长期 | [官网](https://phantomjscloud.com/) |
+
+## 模型与推理
+
+| 名称 | 说明 | 截止日期 | 链接 |
+| --- | --- | --- | --- |
 | 基元律动 | 实名认证奖励 ¥18；35+ 大模型 API 调用，不定时灰测免费调用 | 长期 | [官网](https://t.co/LHAV8Avu5k) |
 | Sophnet | 注册送 ¥100；可调用大模型、云算力，每日签到得 token | 长期 | [官网](https://www.sophnet.com?code=DBK7L9) |
 | SiliconFlow（硅基流动） | 注册及实名认证赠 ¥16，兼容主流国产大模型、部分免费额度 | 2026-12-31 | [官网](https://cloud.siliconflow.cn/i/votJKqZO) |
 | Perplexity API | 部分新账户一次性 $10 额度（添加后 60 天过期），无需订阅 Pro 即可用 API | 2026-12-15（免费模型） | [活动说明](https://www.perplexity.ai/help-center/en/articles/10354847-api-payment-and-billing) |
-| VPN07 | 十年老机场，本人用了三年，稳定不失联。券码 `VPN07VPN07`，9.9 元套餐实付 1 元，70+ 国家/地区 | 长期 | [注册](https://vpn07.com/index.html#/register?code=THPAgnZc) |
-| Manus AI | 活动送 100,000 积分；AI 音乐生成器、视频生成与处理、Wide Research 深度调研 | 2026-12-07 23:00 | [活动页](https://manus.im/zh-cn/events/mexico-app-of-the-day-202612) |
-| ola.cv | .cv 域名注册（佛得角 ccTLD），7 位以上域名 $10，首次下单优惠码 `HAXIN26` 减 $10，首年免费，不用绑卡；7 位以下溢价 | 长期 | [官网](https://www.ola.cv/) |
-| Keenable | 学术计划：学生、教职员工和大学研究人员每月免费 100,000 额度（约 $400），Search、Fetch、SELECT、Monitors 通用，非商业研究与教学，需学校邮箱申请；普通账号每月也有 100,000 次免费请求，不用绑卡 | 长期 | [学术计划](https://keenable.ai/edu) |
-| SearchApi | 搜索引擎结果数据接口（SERP API），支持 Google、Bing、Amazon、YouTube、Google AI Mode 等，免费注册送 100 次请求额度，无需信用卡 | 长期 | [官网](https://www.searchapi.io/) |
-| Firecrawl | 网页搜索、抓取与交互 API，免费档每月 1,000 credits（约抓 1,000 页），不用绑卡 | 长期 | [官网](https://www.firecrawl.dev/) |
-| 故梦吖 API | 免费数据接口平台，33 类 API：热搜榜（百度/微博/抖音/知乎）、天气、IP 查询、壁纸、二维码、翻译等，开放接口调用与 APPKEY 访问 | 长期 | [官网](https://www.gmya.net/api) |
-| Replicas | 云端编码 Agent 沙箱（Claude Code、Codex、Cursor 等跑在隔离 Linux VM），新组织送 $100 用量、无需绑卡、无时间限制；模型费用不含，需自带 Claude/OpenAI 账号或 API key | 长期 | [定价页](https://replicas.dev/pricing) |
-| Parallel | 面向 AI Agent 的网页搜索与研究 API（Search、Extract、Task、Monitor 等），每月最多 5,000 次请求免费，注册最高送 $80 奖励、每月 $5 免费额度，初创企业可申请最高 $250 credits | 长期 | [定价页](https://parallel.ai/pricing) |
-| Empero | 德国人工智能研究实验室，不定期上线免费模型灰度测试 | 长期 | [官网](https://empero.org/) |
 | 开放传神（OpenCSG） | 注册送 ¥30、报名黑客松送 ¥20、实名认证送 ¥30，到手接近 ¥100；支持国产大模型 | 长期 | [活动页](https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?invite=eEK-jfFmbCRJw37VlOnmyg) |
 | TokenRouter | API 网关（OpenAI 兼容）；`deepseek/deepseek-v4.1-flash-1214-free` 输入输出全免费，1M 上下文，注册免卡，零余额并发 5，免费容量有限、稳定性不保证 | 限时（无结束日期） | [官网](https://www.tokenrouter.com/) |
+| NVIDIA NIM | 免费推理：开发者计划免费调用 160+ 模型端点，40 次/分钟、无日上限，免卡 | 长期 | [官网](https://build.nvidia.com/) |
+| Meta Model API | 注册送 $20 额度（Muse 系列模型），仅美国开发者 | 长期 | [官网](https://dev.meta.ai/) |
+| 阿里云百炼 | 新用户 70+ 模型各送 100 万 Token（合计 7000 万+），90 天有效，需实名；注意关自动付费 | 长期 | [官网](https://bailian.console.aliyun.com/) |
+| 火山方舟（豆包） | 每模型送 50 万 Token，Doubao-Lite 永久免费；安心体验模式默认关，记得手动开防欠费 | 长期 | [官网](https://www.volcengine.com/product/ark) |
+| Intel Tiber AI Cloud | 免费 Jupyter 笔记本（Gaudi/Max GPU 共享），免卡；实例需申请审核 | 长期 | [官网](https://ai.cloud.intel.com/) |
+| Qualcomm AI Hub | 免费端侧模型优化：编译/量化/云端真机测性能，优化模型免费下载 | 长期 | [官网](https://aihub.qualcomm.com/) |
+| Empero | 德国人工智能研究实验室，不定期上线免费模型灰度测试 | 长期 | [官网](https://empero.org/) |
+| Manus AI | 活动送 100,000 积分；AI 音乐生成器、视频生成与处理、Wide Research 深度调研 | 2026-12-07 23:00 | [活动页](https://manus.im/zh-cn/events/mexico-app-of-the-day-202612) |
+
+## 云计算与部署
+
+| 名称 | 说明 | 截止日期 | 链接 |
+| --- | --- | --- | --- |
 | Oracle Cloud（甲骨文云） | 免费计算：ARM 2 OCPU / 12GB + 2 台 AMD 小机、200GB 存储、每月 10TB 流量，永久免费；另送 $300（30 天）。需绑卡，ARM 常缺货 | 长期 | [免费套餐](https://www.oracle.com/cloud/free/) |
 | Google Cloud（GCP） | 免费计算：每月 1 台 e2-micro（美国区）+ 30GB 磁盘；新账号另送 $300（90 天）。需绑卡 | 长期 | [免费套餐](https://cloud.google.com/free) |
 | AWS | 免费额度：新账号 $100 + 探索服务最高再得 $100，Free plan 6 个月；30+ 服务 Always Free 限额 | 长期 | [免费套餐](https://aws.amazon.com/free/) |
+| Microsoft Azure | 免费计算：B1s 小机（1核1G）每月 750 小时免 12 个月，东京/香港线路好，每月约 100GB 出站流量；另送 $200 额度（30 天），需绑卡 | 长期 | [免费套餐](https://azure.microsoft.com/free/) |
 | Apply.build | 免费计算：0.5 vCPU / 512MB / 5GB，部署 GitHub 应用，免卡 | 长期 | [官网](https://apply.build/pricing) |
 | DCDeploy | 免费计算：1 核 / 512MB 实例，支持 Docker 部署，每月 1TB 出站流量 | 长期 | [官网](https://dcdeploy.com/pricing) |
 | Railway | 免费计算：每月 $5 用量，单服务最高 1 vCPU / 512MB，含数据库，空闲休眠，免卡 | 长期 | [官网](https://railway.com/pricing) |
@@ -39,16 +58,17 @@
 | Gigalixir | 免费计算：1 个不休眠实例 + 免费 PostgreSQL，Elixir/Phoenix 托管，需绑卡验证不扣费 | 长期 | [官网](https://gigalixir.com/) |
 | Cloady | 免费计算：0.5 vCPU / 1GB / 5GB，每月 10GB 出站流量，免卡（部分区域） | 长期 | [官网](https://cloady.com/) |
 | Fly.io | 免费计算：每月 $5 用量，最多 3 台 Machines，需绑卡（超额自动按量付费，注意设限）；免卡先得 $1（7 天） | 长期 | [官网](https://fly.io/pricing) |
-| NVIDIA NIM | 免费推理：开发者计划免费调用 160+ 模型端点，40 次/分钟、无日上限，免卡 | 长期 | [官网](https://build.nvidia.com/) |
-| Microsoft Azure | 免费计算：B1s 小机（1核1G）每月 750 小时免 12 个月，东京/香港线路好，每月约 100GB 出站流量；另送 $200 额度（30 天），需绑卡 | 长期 | [免费套餐](https://azure.microsoft.com/free/) |
-| Meta Model API | 注册送 $20 额度（Muse 系列模型），仅美国开发者 | 长期 | [官网](https://dev.meta.ai/) |
-| 阿里云百炼 | 新用户 70+ 模型各送 100 万 Token（合计 7000 万+），90 天有效，需实名；注意关自动付费 | 长期 | [官网](https://bailian.console.aliyun.com/) |
-| 火山方舟（豆包） | 每模型送 50 万 Token，Doubao-Lite 永久免费；安心体验模式默认关，记得手动开防欠费 | 长期 | [官网](https://www.volcengine.com/product/ark) |
-| Intel Tiber AI Cloud | 免费 Jupyter 笔记本（Gaudi/Max GPU 共享），免卡；实例需申请审核 | 长期 | [官网](https://ai.cloud.intel.com/) |
-| Qualcomm AI Hub | 免费端侧模型优化：编译/量化/云端真机测性能，优化模型免费下载 | 长期 | [官网](https://aihub.qualcomm.com/) |
-| You.com API | 网页搜索、内容提取与深度研究 API，注册送 $100 额度（$10 注册到账 + $90 验证后到账，60 天有效），不用绑卡；另有免 key MCP 每日 100 次 | 长期 | [创业者计划](https://you.com/startup-grant) |
-| Exa | 面向 AI Agent 的网页搜索 API，免费档每月 $10 额度 + $10 新手奖励（约 2,500 次 Lite 搜索/月），不用绑卡 | 长期 | [定价页](https://exa.ai/pricing) |
+| Replicas | 云端编码 Agent 沙箱（Claude Code、Codex、Cursor 等跑在隔离 Linux VM），新组织送 $100 用量、无需绑卡、无时间限制；模型费用不含，需自带 Claude/OpenAI 账号或 API key | 长期 | [定价页](https://replicas.dev/pricing) |
 | Steel | AI Agent 云浏览器基础设施，免费 Launch 档一次性送 $30 额度（浏览器 $0.10/小时），不用绑卡 | 长期 | [定价页](https://steel.dev/pricing) |
+
+## 其他福利
+
+| 名称 | 说明 | 截止日期 | 链接 |
+| --- | --- | --- | --- |
+| pCloud | 欧洲网盘，送 3 个月 500G 空间 | 长期 | [活动页](https://page.pcloud.com/get500) |
+| VPN07 | 十年老机场，本人用了三年，稳定不失联。券码 `VPN07VPN07`，9.9 元套餐实付 1 元，70+ 国家/地区 | 长期 | [注册](https://vpn07.com/index.html#/register?code=THPAgnZc) |
+| ola.cv | .cv 域名注册（佛得角 ccTLD），7 位以上域名 $10，首次下单优惠码 `HAXIN26` 减 $10，首年免费，不用绑卡；7 位以下溢价 | 长期 | [官网](https://www.ola.cv/) |
+| 故梦吖 API | 免费数据接口平台，33 类 API：热搜榜（百度/微博/抖音/知乎）、天气、IP 查询、壁纸、二维码、翻译等，开放接口调用与 APPKEY 访问 | 长期 | [官网](https://www.gmya.net/api) |
 | Nanonets | 文档数据提取/OCR 自动化，注册送 $50 额度、永不过期，不用绑卡 | 长期 | [定价页](https://nanonets.com/pricing) |
 
 <sub>注：部分链接为邀请链接；活动信息以官方页面为准，可能随时结束或调整。</sub>
