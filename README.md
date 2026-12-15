@@ -20,7 +20,7 @@
 | Parallel | 面向 AI Agent 的网页搜索与研究 API（Search、Extract、Task、Monitor 等），每月最多 5,000 次请求免费，注册最高送 $80 奖励、每月 $5 免费额度，初创企业可申请最高 $250 credits | 长期 | [定价页](https://parallel.ai/pricing) |
 | Empero | 德国人工智能研究实验室，不定期上线免费模型灰度测试 | 长期 | [官网](https://empero.org/) |
 | 开放传神（OpenCSG） | 注册送 ¥30、报名黑客松送 ¥20、实名认证送 ¥30，到手接近 ¥100；支持国产大模型 | 长期 | [活动页](https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?invite=eEK-jfFmbCRJw37VlOnmyg) |
-| TokenRouter | API 网关（158 个模型一个入口，OpenAI 兼容）；`deepseek/deepseek-v4.1-flash-1017-free` 输入输出全免费，注册免卡，零余额并发 5，免费容量有限、稳定性不保证 | 限时（无结束日期） | [官网](https://www.tokenrouter.com/) |
+| TokenRouter | API 网关（OpenAI 兼容）；`deepseek/deepseek-v4.1-flash-1214-free` 输入输出全免费，1M 上下文，注册免卡，零余额并发 5，免费容量有限、稳定性不保证 | 限时（无结束日期） | [官网](https://www.tokenrouter.com/) |
 | Oracle Cloud（甲骨文云） | 免费计算：ARM 2 OCPU / 12GB + 2 台 AMD 小机、200GB 存储、每月 10TB 流量，永久免费；另送 $300（30 天）。需绑卡，ARM 常缺货 | 长期 | [免费套餐](https://www.oracle.com/cloud/free/) |
 | Google Cloud（GCP） | 免费计算：每月 1 台 e2-micro（美国区）+ 30GB 磁盘；新账号另送 $300（90 天）。需绑卡 | 长期 | [免费套餐](https://cloud.google.com/free) |
 | AWS | 免费额度：新账号 $100 + 探索服务最高再得 $100，Free plan 6 个月；30+ 服务 Always Free 限额 | 长期 | [免费套餐](https://aws.amazon.com/free/) |
