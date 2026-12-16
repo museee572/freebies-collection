@@ -34,6 +34,9 @@
 | Qualcomm AI Hub | 免费端侧模型优化：编译/量化/云端真机测性能，优化模型免费下载 | 长期 | [官网](https://aihub.qualcomm.com/) |
 | Empero | 德国人工智能研究实验室，不定期上线免费模型灰度测试 | 长期 | [官网](https://empero.org/) |
 | Manus AI | 活动送 100,000 积分；AI 音乐生成器、视频生成与处理、Wide Research 深度调研 | 2026-12-07 23:00 | [活动页](https://manus.im/zh-cn/events/mexico-app-of-the-day-202612) |
+| Deepgram | 语音 AI API（语音转文字、文字转语音、语音 Agent），注册送 $200 额度（约 700 小时转写），永不过期，不用绑卡 | 长期 | [定价页](https://deepgram.com/pricing) |
+| Speechmatics | 语音转文字 API（多语言、实时转写），注册送 $100 额度（12 个月有效），不用绑卡 | 长期 | [定价页](https://www.speechmatics.com/pricing) |
+| AssemblyAI | 语音 AI API（转写、语音理解），注册送 $50 额度、永不过期，不用绑卡 | 长期 | [定价页](https://www.assemblyai.com/pricing) |
 
 ## 云计算与部署
 
