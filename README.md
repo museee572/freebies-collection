@@ -61,10 +61,10 @@
 | PikaPods | 免费额度：注册送 $5，开源应用一键托管（$1.80/月起），免卡 | 长期 | [官网](https://www.pikapods.com/) |
 | Gigalixir | 免费计算：1 个不休眠实例 + 免费 PostgreSQL，Elixir/Phoenix 托管，需绑卡验证不扣费 | 长期 | [官网](https://gigalixir.com/) |
 | Cloady | 免费计算：0.5 vCPU / 1GB / 5GB，每月 10GB 出站流量，免卡（部分区域） | 长期 | [官网](https://cloady.com/) |
-| Fly.io | 免费计算：每月 $5 用量，最多 3 台 Machines，需绑卡（超额自动按量付费，注意设限）；免卡先得 $1（7 天） | 长期 | [官网](https://fly.io/pricing) |
+| Fly.io | 免费计算：绑卡每月 $5 用量（免卡一次性 $1/7天），最多 3 台小机；超 $5 当月整月按标准价计费，Free 档无专用 IPv4；私人代理条款未明禁但可酌情停号，社区有跑代理被要求升档的警告 | 长期 | [官网](https://fly.io/pricing) |
 | Replicas | 云端编码 Agent 沙箱（Claude Code、Codex、Cursor 等跑在隔离 Linux VM），新组织送 $100 用量、无需绑卡、无时间限制；模型费用不含，需自带 Claude/OpenAI 账号或 API key | 长期 | [定价页](https://replicas.dev/pricing) |
 | Steel | AI Agent 云浏览器基础设施，免费 Launch 档一次性送 $30 额度（浏览器 $0.10/小时），不用绑卡 | 长期 | [定价页](https://steel.dev/pricing) |
-| Prized | 免费计算：新号送 $30 额度、不用绑卡，最小档 2 核 4G 约 $12/月（约 2.5 个月），SSH/WireGuard 接入，适合自托管工具/浏览器；SOC 2 认证中 | 长期 | [官网](https://prized.dev/) |
+| Prized | 免费计算：新号送 $30、不用绑卡（每人一次，重复注册无额度）；2核4G 24小时约 $25/月，$30约够5周，免费额度机器闲置30分钟自动暂停；SSH加密隧道接入，SOC 2 认证中 | 长期 | [官网](https://prized.dev/) |
 | Kamatera | 云服务器 30 天免费试用：1 台配置最高 $100 的服务器（NVMe SSD、1TB 进出流量），需绑卡（限额内不扣费，试用结束前删机免自动收费）；1995 年成立的老牌云厂商，25 个数据中心含香港/东京/新加坡 | 长期 | [免费试用](https://www.kamatera.com/free-trial/) |
 
 ## 其他福利
