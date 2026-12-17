@@ -15,6 +15,7 @@
 | TinyFish | 搜索与抓取 API，Search/Fetch 完全免费（30 次/分钟），新号送 $8 额度免卡；云浏览器 $0.002/分钟 | 长期 | [定价页](https://www.tinyfish.ai/pricing) |
 | Jina AI | Reader 单页转 Markdown（r.jina.ai 前缀），无 key 20 次/分钟；新 key 送 1000 万 token，搜索约 $0.5/千次 | 长期 | [官网](https://jina.ai/) |
 | PhantomJsCloud | 云端无头浏览器 API，渲染 JS 页面出 HTML/PDF/截图；免费约 500 页/天，免卡 | 长期 | [官网](https://phantomjscloud.com/) |
+| Scrapfly | 网页抓取、云浏览器、截图与结构化提取 API（一把 key 通用额度池），免费档每月 1,000 credits（数据中心 IP 抓取 1 credit/页、JS 渲染 +5），不用绑卡；SOC 2 Type II / ISO 27001 | 长期 | [定价页](https://scrapfly.io/pricing) |
 
 ## 模型与推理
 
@@ -63,6 +64,7 @@
 | Fly.io | 免费计算：每月 $5 用量，最多 3 台 Machines，需绑卡（超额自动按量付费，注意设限）；免卡先得 $1（7 天） | 长期 | [官网](https://fly.io/pricing) |
 | Replicas | 云端编码 Agent 沙箱（Claude Code、Codex、Cursor 等跑在隔离 Linux VM），新组织送 $100 用量、无需绑卡、无时间限制；模型费用不含，需自带 Claude/OpenAI 账号或 API key | 长期 | [定价页](https://replicas.dev/pricing) |
 | Steel | AI Agent 云浏览器基础设施，免费 Launch 档一次性送 $30 额度（浏览器 $0.10/小时），不用绑卡 | 长期 | [定价页](https://steel.dev/pricing) |
+| Kamatera | 云服务器 30 天免费试用：1 台配置最高 $100 的服务器（NVMe SSD、1TB 进出流量），需绑卡（限额内不扣费，试用结束前删机免自动收费）；1995 年成立的老牌云厂商，25 个数据中心含香港/东京/新加坡 | 长期 | [免费试用](https://www.kamatera.com/free-trial/) |
 
 ## 其他福利
 
