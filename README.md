@@ -77,4 +77,11 @@
 | 故梦吖 API | 免费数据接口平台，33 类 API：热搜榜（百度/微博/抖音/知乎）、天气、IP 查询、壁纸、二维码、翻译等，开放接口调用与 APPKEY 访问 | 长期 | [官网](https://www.gmya.net/api) |
 | Nanonets | 文档数据提取/OCR 自动化，注册送 $50 额度、永不过期，不用绑卡 | 长期 | [定价页](https://nanonets.com/pricing) |
 
+
+## 选购指南知识库
+
+| 名称 | 说明 | 截止日期 | 链接 |
+| --- | --- | --- | --- |
+| eSIM白卡知识库 | [eSIM白卡知识库 v1.9](esim-guide/README.md) | 长期 | [知识库](esim-guide/README.md) |
+
 <sub>注：部分链接为邀请链接；活动信息以官方页面为准，可能随时结束或调整。</sub>
