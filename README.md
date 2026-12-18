@@ -85,6 +85,7 @@
 
 | 名称 | 说明 | 截止日期 | 链接 |
 | --- | --- | --- | --- |
+| Shelled AI | AI编程智能体，码`WINTERHACK`领$100模型额度，覆盖OpenAI/Anthropic/Gemini/Grok，免卡 | 限时 | [官网](https://app.shelled.ai) |
 | Hark | 免费个人AI智能体，主模型Opus-5.5能力强，自带云电脑能登网站办事，免卡 | 长期 | [注册](https://hark.com/r/7TSQ4Z) |
 
 ## 选购指南知识库
