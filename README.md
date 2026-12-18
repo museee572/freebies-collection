@@ -39,7 +39,6 @@
 | Deepgram | 语音 AI API（语音转文字、文字转语音、语音 Agent），注册送 $200 额度（约 700 小时转写），永不过期，不用绑卡 | 长期 | [定价页](https://deepgram.com/pricing) |
 | Speechmatics | 语音转文字 API（多语言、实时转写），注册送 $100 额度（12 个月有效），不用绑卡 | 长期 | [定价页](https://www.speechmatics.com/pricing) |
 | AssemblyAI | 语音 AI API（转写、语音理解），注册送 $50 额度、永不过期，不用绑卡 | 长期 | [定价页](https://www.assemblyai.com/pricing) |
-| River AI | 开源模型训练/推理平台（xAI联合创始人创办，融资$11亿），注册送$25额度，推理比官方便宜20%（DeepSeek/GLM），免卡 | 长期 | [官网](https://river.ai/pricing) |
 
 ## 云计算与部署
 
