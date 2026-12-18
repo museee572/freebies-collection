@@ -28,6 +28,8 @@
 | 开放传神（OpenCSG） | 注册送 ¥30、报名黑客松送 ¥20、实名认证送 ¥30，到手接近 ¥100；支持国产大模型 | 长期 | [活动页](https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?invite=eEK-jfFmbCRJw37VlOnmyg) |
 | TokenRouter | API 网关（OpenAI 兼容）；`deepseek/deepseek-v4.1-flash-1214-free` 输入输出全免费，1M 上下文，注册免卡，零余额并发 5，免费容量有限、稳定性不保证 | 限时（无结束日期） | [官网](https://www.tokenrouter.com/) |
 | NVIDIA NIM | 免费推理：开发者计划免费调用 160+ 模型端点，40 次/分钟、无日上限，免卡 | 长期 | [官网](https://build.nvidia.com/) |
+| Requesty | LLM API 网关（OpenAI 兼容），免费模型含 Gemma 4 31B、Nemotron 3 Ultra 550B 等，新组织 200 次/天、20 次/分钟，零余额免绑卡；部分免费模型供应商可能留存或用数据训练，敏感数据慎用 | 长期 | [免费模型](https://requesty.ai/free-models) |
+| Tripo AI | AI 3D 模型生成，Studio 免费档每月 200 credits（约 13 个模型，公开模型、非商用）；OpenAPI 首次生成 key 送 2,000 credits（约 $20），免绑卡 | 长期 | [定价页](https://tripo3d.ai/pricing) |
 | Meta Model API | 注册送 $20 额度（Muse 系列模型），仅美国开发者 | 长期 | [官网](https://dev.meta.ai/) |
 | 阿里云百炼 | 新用户 70+ 模型各送 100 万 Token（合计 7000 万+），90 天有效，需实名；注意关自动付费 | 长期 | [官网](https://bailian.console.aliyun.com/) |
 | 火山方舟（豆包） | 每模型送 50 万 Token，Doubao-Lite 永久免费；安心体验模式默认关，记得手动开防欠费 | 长期 | [官网](https://www.volcengine.com/product/ark) |
@@ -66,6 +68,7 @@
 | Steel | AI Agent 云浏览器基础设施，免费 Launch 档一次性送 $30 额度（浏览器 $0.10/小时），不用绑卡 | 长期 | [定价页](https://steel.dev/pricing) |
 | Prized | 免费计算：新号送 $30、不用绑卡（每人一次，重复注册无额度）；2核4G 24小时约 $25/月，$30约够5周，免费额度机器闲置30分钟自动暂停；SSH加密隧道接入，SOC 2 认证中 | 长期 | [官网](https://prized.dev/) |
 | Kamatera | 云服务器 30 天免费试用：1 台配置最高 $100 的服务器（NVMe SSD、1TB 进出流量），需绑卡（限额内不扣费，试用结束前删机免自动收费）；1995 年成立的老牌云厂商，25 个数据中心含香港/东京/新加坡 | 长期 | [免费试用](https://www.kamatera.com/free-trial/) |
+| T Cloud Public | 德国电信旗下欧洲主权云（原 Open Telekom Cloud），新签约送 €250 起步额度（券码 `4UTCP250`），额度签约后 2 个月过期、无最低合约期；面向欧洲企业客户、需签约填公司资料，个人未必能开 | 2026-12-31 | [定价页](https://t-cloud-public.com/en/prices) |
 
 ## 其他福利
 
