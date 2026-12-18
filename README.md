@@ -24,7 +24,7 @@
 | 基元律动 | 实名认证奖励 ¥18；35+ 大模型 API 调用，不定时灰测免费调用 | 长期 | [官网](https://t.co/LHAV8Avu5k) |
 | Sophnet | 注册送 ¥100；可调用大模型、云算力，每日签到得 token | 长期 | [官网](https://www.sophnet.com?code=DBK7L9) |
 | SiliconFlow（硅基流动） | 注册及实名认证赠 ¥16，兼容主流国产大模型、部分免费额度 | 2026-12-31 | [官网](https://cloud.siliconflow.cn/i/votJKqZO) |
-| Perplexity API | 部分新账户一次性 $10 额度（添加后 60 天过期），无需订阅 Pro 即可用 API | 2026-12-15（免费模型） | [活动说明](https://www.perplexity.ai/help-center/en/articles/10354847-api-payment-and-billing) |
+| Perplexity API | 部分新账户一次性 $10 额度（添加后 60 天过期）；注册额度单独不能解锁 Agent API，需另购额度；无需订阅 Pro | 长期 | [活动说明](https://www.perplexity.ai/help-center/en/articles/10354847-api-payment-and-billing) |
 | 开放传神（OpenCSG） | 注册送 ¥30、报名黑客松送 ¥20、实名认证送 ¥30，到手接近 ¥100；支持国产大模型 | 长期 | [活动页](https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?invite=eEK-jfFmbCRJw37VlOnmyg) |
 | TokenRouter | API 网关（OpenAI 兼容）；`deepseek/deepseek-v4.1-flash-1214-free` 输入输出全免费，1M 上下文，注册免卡，零余额并发 5，免费容量有限、稳定性不保证 | 限时（无结束日期） | [官网](https://www.tokenrouter.com/) |
 | NVIDIA NIM | 免费推理：开发者计划免费调用 160+ 模型端点，40 次/分钟、无日上限，免卡 | 长期 | [官网](https://build.nvidia.com/) |
@@ -36,7 +36,6 @@
 | Intel Tiber AI Cloud | 免费 Jupyter 笔记本（Gaudi/Max GPU 共享），免卡；实例需申请审核 | 长期 | [官网](https://ai.cloud.intel.com/) |
 | Qualcomm AI Hub | 免费端侧模型优化：编译/量化/云端真机测性能，优化模型免费下载 | 长期 | [官网](https://aihub.qualcomm.com/) |
 | Empero | 德国人工智能研究实验室，不定期上线免费模型灰度测试 | 长期 | [官网](https://empero.org/) |
-| Manus AI | 活动送 100,000 积分；AI 音乐生成器、视频生成与处理、Wide Research 深度调研 | 2026-12-07 23:00 | [活动页](https://manus.im/zh-cn/events/mexico-app-of-the-day-202612) |
 | Deepgram | 语音 AI API（语音转文字、文字转语音、语音 Agent），注册送 $200 额度（约 700 小时转写），永不过期，不用绑卡 | 长期 | [定价页](https://deepgram.com/pricing) |
 | Speechmatics | 语音转文字 API（多语言、实时转写），注册送 $100 额度（12 个月有效），不用绑卡 | 长期 | [定价页](https://www.speechmatics.com/pricing) |
 | AssemblyAI | 语音 AI API（转写、语音理解），注册送 $50 额度、永不过期，不用绑卡 | 长期 | [定价页](https://www.assemblyai.com/pricing) |
