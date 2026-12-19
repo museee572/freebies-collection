@@ -70,6 +70,7 @@
 | Kamatera | 云服务器 30 天免费试用：1 台配置最高 $100 的服务器（NVMe SSD、1TB 进出流量），需绑卡（限额内不扣费，试用结束前删机免自动收费）；1995 年成立的老牌云厂商，25 个数据中心含香港/东京/新加坡 | 长期 | [免费试用](https://www.kamatera.com/free-trial/) |
 | T Cloud Public | 德国电信旗下欧洲主权云（原 Open Telekom Cloud），新签约送 €250 起步额度（券码 `4UTCP250`），额度签约后 2 个月过期、无最低合约期；面向欧洲企业客户、需签约填公司资料，个人未必能开 | 2026-12-31 | [定价页](https://t-cloud-public.com/en/prices) |
 | UpCloud | 云服务器试用：标准7天€10、上限2核4G，促销码`boost500`30天$500（以账户显示为准），需绑卡预授权€0-1；芬兰2011年老牌，ISO27001认证，临时开机器够用 | 长期 | [官网](https://upcloud.com/) |
+| AgentPhone | 美国VoIP号码API，注册送$5额度免卡，开号$3/月（剩$2），入站短信/来电可接，VoIP号部分平台拒收验证码 | 长期 | [官网](https://agentphone.ai/) |
 | ABLENET VPS | 日本老牌 VPS，生产环境免费试用 10 天（Linux/Windows 均可，支持 Docker、Python、Dify/n8n 等自托管），需登记信用卡，10 天内解约完全免费、到期自动解约不自动续费 | 长期 | [免费试用](https://ablenet.jp/vps/trial.html) |
 
 ## 其他福利
