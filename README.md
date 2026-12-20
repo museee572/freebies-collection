@@ -21,7 +21,7 @@
 
 | 名称 | 说明 | 截止日期 | 链接 |
 | --- | --- | --- | --- |
-| 基元律动 | 实名认证奖励 ¥18；35+ 大模型 API 调用，不定时灰测免费调用 | 长期 | [官网](https://t.co/LHAV8Avu5k) |
+| 基元律动 | 实名认证奖励 ¥18；35+ 大模型 API 调用，不定时灰测免费调用 | 长期 | [官网](https://tokenrhythm.studio/i/rf_tr_JGQSNQ?share_id=df6ad307-c852-4ea2-af09-0eead51894b5) |
 | Sophnet | 注册送 ¥100；可调用大模型、云算力，每日签到得 token | 长期 | [官网](https://www.sophnet.com?code=DBK7L9) |
 | SiliconFlow（硅基流动） | 注册及实名认证赠 ¥16，兼容主流国产大模型、部分免费额度 | 2026-12-31 | [官网](https://cloud.siliconflow.cn/i/votJKqZO) |
 | Perplexity API | 部分新账户一次性 $10 额度（添加后 60 天过期）；注册额度单独不能解锁 Agent API，需另购额度；无需订阅 Pro | 长期 | [活动说明](https://www.perplexity.ai/help-center/en/articles/10354847-api-payment-and-billing) |
