@@ -72,6 +72,8 @@
 | UpCloud | 云服务器试用：标准7天€10、上限2核4G，促销码`boost500`30天$500（以账户显示为准），需绑卡预授权€0-1；芬兰2011年老牌，ISO27001认证，临时开机器够用 | 长期 | [官网](https://upcloud.com/) |
 | AgentPhone | 美国VoIP号码API，注册送$5额度免卡，开号$3/月（剩$2），入站短信/来电可接，VoIP号部分平台拒收验证码 | 长期 | [官网](https://agentphone.ai/) |
 | ABLENET VPS | 日本老牌 VPS，生产环境免费试用 10 天（Linux/Windows 均可，支持 Docker、Python、Dify/n8n 等自托管），需登记信用卡，10 天内解约完全免费、到期自动解约不自动续费 | 长期 | [免费试用](https://ablenet.jp/vps/trial.html) |
+| Civo | 英国云厂商（伦敦，2018 年前后成立），新账号绑卡送 $250 额度，注册后 21 天内绑卡领取、到账后 31 天有效，可用于 CPU/GPU 实例与 Kubernetes；额度过期后按量付费，记得删机 | 长期 | [官方 FAQ](https://civo.com/docs/faq) |
+| Kaggle | Google 旗下数据科学平台，Notebooks 免费 GPU 每周约 30 小时配额（官方口径、随资源浮动），免卡，适合跑训练/推理实验 | 长期 | [官方文档](https://kaggle.com/docs/efficient-gpu-usage) |
 
 ## 其他福利
 
