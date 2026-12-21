@@ -40,6 +40,7 @@
 | Speechmatics | 语音转文字 API（多语言、实时转写），注册送 $100 额度（12 个月有效），不用绑卡 | 长期 | [定价页](https://www.speechmatics.com/pricing) |
 | AssemblyAI | 语音 AI API（转写、语音理解），注册送 $50 额度、永不过期，不用绑卡 | 长期 | [定价页](https://www.assemblyai.com/pricing) |
 | 蚂蚁数科DTMaaS | 大模型聚合API（DeepSeek/Kimi/Qwen等），免费1000 Credits，填邀请码`EGZFCM9N`得2000，免卡 | 长期 | [邀请注册](https://maas.antdigital.com/invite/EGZFCM9N) |
+| Sakana Code | 日本 Sakana AI 编程智能体（开源），从 Sakana Code 登录 API 平台送 $10 额度（默认 Fugu Max v2 模型），新老账号均可、每号一次，限前 5,000 个账号，额度到账后 1 个月有效 | 2027-01-31 | [官网](https://sakana.ai/code/) |
 
 ## 云计算与部署
 
@@ -74,6 +75,7 @@
 | ABLENET VPS | 日本老牌 VPS，生产环境免费试用 10 天（Linux/Windows 均可，支持 Docker、Python、Dify/n8n 等自托管），需登记信用卡，10 天内解约完全免费、到期自动解约不自动续费 | 长期 | [免费试用](https://ablenet.jp/vps/trial.html) |
 | Civo | 英国云厂商（伦敦，2018 年前后成立），新账号绑卡送 $250 额度，注册后 21 天内绑卡领取、到账后 31 天有效，可用于 CPU/GPU 实例与 Kubernetes；额度过期后按量付费，记得删机 | 长期 | [官方 FAQ](https://civo.com/docs/faq) |
 | Kaggle | Google 旗下数据科学平台，Notebooks 免费 GPU 每周约 30 小时配额（官方口径、随资源浮动），免卡，适合跑训练/推理实验 | 长期 | [官方文档](https://kaggle.com/docs/efficient-gpu-usage) |
+| OVHcloud | 法国老牌云厂商（欧洲上市），Public Cloud 首个项目送 $200 额度、1 个月有效，可开云服务器/GPU/Kubernetes；需先绑支付方式，额度用完自动按量扣费，记得删项目 | 长期 | [免费试用](https://www.ovhcloud.com/asia/public-cloud/free-trial/) |
 
 ## 其他福利
 
