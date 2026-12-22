@@ -39,6 +39,7 @@
 | Deepgram | 语音 AI API（语音转文字、文字转语音、语音 Agent），注册送 $200 额度（约 700 小时转写），永不过期，不用绑卡 | 长期 | [定价页](https://deepgram.com/pricing) |
 | Speechmatics | 语音转文字 API（多语言、实时转写），注册送 $100 额度（12 个月有效），不用绑卡 | 长期 | [定价页](https://www.speechmatics.com/pricing) |
 | AssemblyAI | 语音 AI API（转写、语音理解），注册送 $50 额度、永不过期，不用绑卡 | 长期 | [定价页](https://www.assemblyai.com/pricing) |
+| Gladia | 语音转文字 API（100+ 语言、说话人分离），新账号送 €50 额度、1 年有效（约 294 小时异步转写），预付钱包、用完再充值；法国公司、OVH 集团旗下，SOC 2 Type II / ISO 27001 | 长期 | [定价页](https://www.gladia.io/pricing) |
 | 蚂蚁数科DTMaaS | 大模型聚合API（DeepSeek/Kimi/Qwen等），免费1000 Credits，填邀请码`EGZFCM9N`得2000，免卡 | 长期 | [邀请注册](https://maas.antdigital.com/invite/EGZFCM9N) |
 | Sakana Code | 日本 Sakana AI 编程智能体（开源），从 Sakana Code 登录 API 平台送 $10 额度（默认 Fugu Max v2 模型），新老账号均可、每号一次，限前 5,000 个账号，额度到账后 1 个月有效 | 2027-01-31 | [官网](https://sakana.ai/code/) |
 
@@ -86,6 +87,7 @@
 | ola.cv | .cv 域名注册（佛得角 ccTLD），7 位以上域名 $10，首次下单优惠码 `HAXIN26` 减 $10，首年免费，不用绑卡；7 位以下溢价 | 长期 | [官网](https://www.ola.cv/) |
 | 故梦吖 API | 免费数据接口平台，33 类 API：热搜榜（百度/微博/抖音/知乎）、天气、IP 查询、壁纸、二维码、翻译等，开放接口调用与 APPKEY 访问 | 长期 | [官网](https://www.gmya.net/api) |
 | Nanonets | 文档数据提取/OCR 自动化，注册送 $50 额度、永不过期，不用绑卡 | 长期 | [定价页](https://nanonets.com/pricing) |
+| Unstructured | 文档解析 API（PDF/图片/音视频转 LLM 可用结构化文本），个人版注册送 $150 一次性额度，不用绑卡；SOC 2 Type II / ISO 27001 | 长期 | [定价页](https://unstructured.io/pricing) |
 
 
 
