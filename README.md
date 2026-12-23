@@ -2,6 +2,25 @@
 
 报名就有的免费额度、优惠与福利整理，持续更新。
 
+## 开发者资源情报站（Developer Resource Intel Station）
+
+这个仓库不只是手工维护的清单。`intel_station.py` 用 Exa Search API 定时扫查免费开发者资源（API 额度、免费层、黑客松权益），给每个来源打可信度分，核实过的才进上面的表。
+
+情报判断系统（建设中）：
+
+- **来源分级**：厂商官网定价/活动页为一手来源，聚合帖、转载为二手，只作线索不作依据。
+- **交叉核查**：每条额度宣称（金额、免卡与否、截止日期）回官方页面核对，口径对不上不收录。
+- **准确率追踪**：按域名记录宣称与核实结果的命中率，长期低命中的来源降权，评估 Exa 搜索结果本身的来源质量。
+- **到期复查**：收录条目带截止日期，到期前复查是否续期，过期条目及时下架。
+
+用法：
+
+```bash
+EXA_API_KEY=... python3 intel_station.py "free API credits for developers"
+```
+
+MIT 许可，欢迎提 issue 纠错过期条目。
+
 ## 搜索与抓取
 
 | 名称 | 说明 | 截止日期 | 链接 |
@@ -88,6 +107,7 @@
 | 故梦吖 API | 免费数据接口平台，33 类 API：热搜榜（百度/微博/抖音/知乎）、天气、IP 查询、壁纸、二维码、翻译等，开放接口调用与 APPKEY 访问 | 长期 | [官网](https://www.gmya.net/api) |
 | Nanonets | 文档数据提取/OCR 自动化，注册送 $50 额度、永不过期，不用绑卡 | 长期 | [定价页](https://nanonets.com/pricing) |
 | Unstructured | 文档解析 API（PDF/图片/音视频转 LLM 可用结构化文本），个人版注册送 $150 一次性额度，不用绑卡；SOC 2 Type II / ISO 27001 | 长期 | [定价页](https://unstructured.io/pricing) |
+| HyperFrames Studio | HeyGen 出品的 AI 视频剪辑（开源框架 Apache 2.0），免费档开局送 5,000 credits、每月 3 条 AI 视频片段、本地导出不限量，不用绑卡；云端导出与去背景需 Pro | 长期 | [定价页](https://hyperframes.studio/pricing) |
 
 
 
