@@ -59,6 +59,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Speechmatics | 语音转文字 API（多语言、实时转写），注册送 $100 额度（12 个月有效），不用绑卡 | 长期 | [定价页](https://www.speechmatics.com/pricing) |
 | AssemblyAI | 语音 AI API（转写、语音理解），注册送 $50 额度、永不过期，不用绑卡 | 长期 | [定价页](https://www.assemblyai.com/pricing) |
 | Gladia | 语音转文字 API（100+ 语言、说话人分离），新账号送 €50 额度、1 年有效（约 294 小时异步转写），预付钱包、用完再充值；法国公司、OVH 集团旗下，SOC 2 Type II / ISO 27001 | 长期 | [定价页](https://www.gladia.io/pricing) |
+| Cartesia | 语音 AI API（TTS/STT，Sonic 模型支持中文等 44 种语言、低延迟），免费档每月 20,000 credits（TTS 约 2 万字符/月），不用绑卡；免费档无商用授权，商用需 Pro（$5/月起） | 长期 | [定价页](https://cartesia.ai/pricing) |
 | 蚂蚁数科DTMaaS | 大模型聚合API（DeepSeek/Kimi/Qwen等），免费1000 Credits，填邀请码`EGZFCM9N`得2000，免卡 | 长期 | [邀请注册](https://maas.antdigital.com/invite/EGZFCM9N) |
 | Sakana Code | 日本 Sakana AI 编程智能体（开源），从 Sakana Code 登录 API 平台送 $10 额度（默认 Fugu Max v2 模型），新老账号均可、每号一次，限前 5,000 个账号，额度到账后 1 个月有效 | 2027-01-31 | [官网](https://sakana.ai/code/) |
 
