@@ -72,6 +72,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Google Cloud（GCP） | 免费计算：每月 1 台 e2-micro（美国区）+ 30GB 磁盘；新账号另送 $300（90 天）。需绑卡 | 长期 | [免费套餐](https://cloud.google.com/free) |
 | AWS | 免费额度：新账号 $100 + 探索服务最高再得 $100，Free plan 6 个月；30+ 服务 Always Free 限额 | 长期 | [免费套餐](https://aws.amazon.com/free/) |
 | Microsoft Azure | 免费计算：B1s 小机（1核1G）每月 750 小时免 12 个月，东京/香港线路好，每月约 100GB 出站流量；另送 $200 额度（30 天），需绑卡 | 长期 | [免费套餐](https://azure.microsoft.com/free/) |
+| IBM Cloud | 新账号送 $200 额度（30 天有效，不可用于第三方产品），另有 40+ Lite 永久免费产品（含 Watson TTS 每月 10,000 字符）；需绑卡做身份验证（小额预授权），超额按量扣费，记得删资源 | 长期 | [免费套餐](https://www.ibm.com/products/cloud/free) |
 | Apply.build | 免费计算：0.5 vCPU / 512MB / 5GB，部署 GitHub 应用，免卡 | 长期 | [官网](https://apply.build/pricing) |
 | DCDeploy | 免费计算：1 核 / 512MB 实例，支持 Docker 部署，每月 1TB 出站流量 | 长期 | [官网](https://dcdeploy.com/pricing) |
 | Railway | 免费计算：每月 $5 用量，单服务最高 1 vCPU / 512MB，含数据库，空闲休眠，免卡 | 长期 | [官网](https://railway.com/pricing) |
