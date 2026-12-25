@@ -47,6 +47,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | 开放传神（OpenCSG） | 注册送 ¥30、报名黑客松送 ¥20、实名认证送 ¥30，到手接近 ¥100；支持国产大模型 | 长期 | [活动页](https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?invite=eEK-jfFmbCRJw37VlOnmyg) |
 | TokenRouter | API 网关（OpenAI 兼容）；`deepseek/deepseek-v4.1-flash-1214-free` 输入输出全免费，1M 上下文，注册免卡，零余额并发 5，免费容量有限、稳定性不保证 | 限时（无结束日期） | [官网](https://www.tokenrouter.com/) |
 | NVIDIA NIM | 免费推理：开发者计划免费调用 160+ 模型端点，40 次/分钟、无日上限，免卡 | 长期 | [官网](https://build.nvidia.com/) |
+| IFM K2 Horizon | 旗舰375B-A23B API免费10M token/天/key，512K上下文，免卡 | 长期 | [限额说明](https://docs.ifm.ai/docs/limits.md) |
 | Requesty | LLM API 网关（OpenAI 兼容），免费模型含 Gemma 4 31B、Nemotron 3 Ultra 550B 等，新组织 200 次/天、20 次/分钟，零余额免绑卡；部分免费模型供应商可能留存或用数据训练，敏感数据慎用 | 长期 | [免费模型](https://requesty.ai/free-models) |
 | Tripo AI | AI 3D 模型生成，Studio 免费档每月 200 credits（约 13 个模型，公开模型、非商用）；OpenAPI 首次生成 key 送 2,000 credits（约 $20），免绑卡 | 长期 | [定价页](https://tripo3d.ai/pricing) |
 | Meta Model API | 注册送 $20 额度（Muse 系列模型），仅美国开发者 | 长期 | [官网](https://dev.meta.ai/) |
