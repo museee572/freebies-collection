@@ -35,6 +35,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Jina AI | Reader 单页转 Markdown（r.jina.ai 前缀），无 key 20 次/分钟；新 key 送 1000 万 token，搜索约 $0.5/千次 | 长期 | [官网](https://jina.ai/) |
 | PhantomJsCloud | 云端无头浏览器 API，渲染 JS 页面出 HTML/PDF/截图；免费约 500 页/天，免卡 | 长期 | [官网](https://phantomjscloud.com/) |
 | Scrapfly | 网页抓取、云浏览器、截图与结构化提取 API（一把 key 通用额度池），免费档每月 1,000 credits（数据中心 IP 抓取 1 credit/页、JS 渲染 +5），不用绑卡；SOC 2 Type II / ISO 27001 | 长期 | [定价页](https://scrapfly.io/pricing) |
+| ZenRows | 网页抓取/提取/爬取 API（西班牙公司，2021 年成立），免费档每月 5,000 credits（普通页 1 credit、JS 渲染 5、强防护页 25），5 并发，不用绑卡；免费档不含云浏览器与住宅代理 | 长期 | [定价页](https://zenrows.com/pricing) |
 
 ## 模型与推理
 
@@ -99,6 +100,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Civo | 英国云厂商（伦敦，2018 年前后成立），新账号绑卡送 $250 额度，注册后 21 天内绑卡领取、到账后 31 天有效，可用于 CPU/GPU 实例与 Kubernetes；额度过期后按量付费，记得删机 | 长期 | [官方 FAQ](https://civo.com/docs/faq) |
 | Kaggle | Google 旗下数据科学平台，Notebooks 免费 GPU 每周约 30 小时配额（官方口径、随资源浮动），免卡，适合跑训练/推理实验 | 长期 | [官方文档](https://kaggle.com/docs/efficient-gpu-usage) |
 | OVHcloud | 法国老牌云厂商（欧洲上市），Public Cloud 首个项目送 $200 额度、1 个月有效，可开云服务器/GPU/Kubernetes；需先绑支付方式，额度用完自动按量扣费，记得删项目 | 长期 | [免费试用](https://www.ovhcloud.com/asia/public-cloud/free-trial/) |
+| Akamai Cloud（原 Linode） | 新客户送 $100 额度、激活后 60 天有效，可开云服务器（GPU 除外），有东京/大阪区；需绑支付方式验证，试用期内不扣费，额度过期不结转，准备好再注册别提前烧倒计时 | 长期 | [官网](https://www.akamai.com/cloud) |
 
 ## 其他福利
 
@@ -111,6 +113,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Nanonets | 文档数据提取/OCR 自动化，注册送 $50 额度、永不过期，不用绑卡 | 长期 | [定价页](https://nanonets.com/pricing) |
 | Unstructured | 文档解析 API（PDF/图片/音视频转 LLM 可用结构化文本），个人版注册送 $150 一次性额度，不用绑卡；SOC 2 Type II / ISO 27001 | 长期 | [定价页](https://unstructured.io/pricing) |
 | HyperFrames Studio | HeyGen 出品的 AI 视频剪辑（开源框架 Apache 2.0），免费档开局送 5,000 credits、每月 3 条 AI 视频片段、本地导出不限量，不用绑卡；云端导出与去背景需 Pro | 长期 | [定价页](https://hyperframes.studio/pricing) |
+| Runway | AI 视频/图像生成，免费档一次性送 125 credits、永不过期不刷新（Gen-4.5 约 12 credits/秒，够试约 10 秒），5GB 存储，不用绑卡 | 长期 | [定价页](https://runwayml.com/en/pricing) |
 
 
 
