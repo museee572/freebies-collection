@@ -103,6 +103,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Kaggle | Google 旗下数据科学平台，Notebooks 免费 GPU 每周约 30 小时配额（官方口径、随资源浮动），免卡，适合跑训练/推理实验 | 长期 | [官方文档](https://kaggle.com/docs/efficient-gpu-usage) |
 | OVHcloud | 法国老牌云厂商（欧洲上市），Public Cloud 首个项目送 $200 额度、1 个月有效，可开云服务器/GPU/Kubernetes；需先绑支付方式，额度用完自动按量扣费，记得删项目 | 长期 | [免费试用](https://www.ovhcloud.com/asia/public-cloud/free-trial/) |
 | Akamai Cloud（原 Linode） | 新客户送 $100 额度、激活后 60 天有效，可开云服务器（GPU 除外），有东京/大阪区；需绑支付方式验证，试用期内不扣费，额度过期不结转，准备好再注册别提前烧倒计时 | 长期 | [官网](https://www.akamai.com/cloud) |
+| 阿里云PAI | 新用户免费GPU：DSW每月250计算时连发3月（A10 24G约35小时/月），DLC训练100计算时，EAS部署500元抵扣金；实名新用户一次、先领后建实例，超额转按量扣费记得关机 | 长期 | [试用中心](https://free.aliyun.com/) |
 
 ## 其他福利
 
