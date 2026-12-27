@@ -62,6 +62,8 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | AssemblyAI | 语音 AI API（转写、语音理解），注册送 $50 额度、永不过期，不用绑卡 | 长期 | [定价页](https://www.assemblyai.com/pricing) |
 | Gladia | 语音转文字 API（100+ 语言、说话人分离），新账号送 €50 额度、1 年有效（约 294 小时异步转写），预付钱包、用完再充值；法国公司、OVH 集团旗下，SOC 2 Type II / ISO 27001 | 长期 | [定价页](https://www.gladia.io/pricing) |
 | Cartesia | 语音 AI API（TTS/STT，Sonic 模型支持中文等 44 种语言、低延迟），免费档每月 20,000 credits（TTS 约 2 万字符/月），不用绑卡；免费档无商用授权，商用需 Pro（$5/月起） | 长期 | [定价页](https://cartesia.ai/pricing) |
+| Speechify API | 文字转语音 API（Simba 模型，Simba 3.5 支持 48 种语言），免费档每月 500,000 字符（Simba 3.5 为 333,000 字符），不用绑卡，含商用授权，用完暂停至下月 | 长期 | [定价页](https://speechify.ai/pricing) |
+| Bland Speech | 文字转语音 API（Bland 自研模型，2023 年创立、累计融资超 $100M），新账号送 50,000 字符免费额度、额度不过期，之后 $0.04/千字符按量付费 | 长期 | [官网](https://www.bland.ai/speech) |
 | 蚂蚁数科DTMaaS | 大模型聚合API（DeepSeek/Kimi/Qwen等），免费1000 Credits，填邀请码`EGZFCM9N`得2000，免卡 | 长期 | [邀请注册](https://maas.antdigital.com/invite/EGZFCM9N) |
 | Sakana Code | 日本 Sakana AI 编程智能体（开源），从 Sakana Code 登录 API 平台送 $10 额度（默认 Fugu Max v2 模型），新老账号均可、每号一次，限前 5,000 个账号，额度到账后 1 个月有效 | 2027-01-31 | [官网](https://sakana.ai/code/) |
 
@@ -114,6 +116,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Unstructured | 文档解析 API（PDF/图片/音视频转 LLM 可用结构化文本），个人版注册送 $150 一次性额度，不用绑卡；SOC 2 Type II / ISO 27001 | 长期 | [定价页](https://unstructured.io/pricing) |
 | HyperFrames Studio | HeyGen 出品的 AI 视频剪辑（开源框架 Apache 2.0），免费档开局送 5,000 credits、每月 3 条 AI 视频片段、本地导出不限量，不用绑卡；云端导出与去背景需 Pro | 长期 | [定价页](https://hyperframes.studio/pricing) |
 | Runway | AI 视频/图像生成，免费档一次性送 125 credits、永不过期不刷新（Gen-4.5 约 12 credits/秒，够试约 10 秒），5GB 存储，不用绑卡 | 长期 | [定价页](https://runwayml.com/en/pricing) |
+| Twilio Voice AI Hackathon | Devpost 线上黑客松，注册参赛者可申请 $25 Twilio 优惠码（每人一码、先到先得，限用于黑客松项目；试用账号升级时兑换，试用注册不用绑卡），申请截止 2027-01-22 12:00 PT，码 2027-01-25 过期 | 2027-01-22 | [活动页](https://twilio.devpost.com/) |
 
 
 
