@@ -36,6 +36,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | PhantomJsCloud | 云端无头浏览器 API，渲染 JS 页面出 HTML/PDF/截图；免费约 500 页/天，免卡 | 长期 | [官网](https://phantomjscloud.com/) |
 | Scrapfly | 网页抓取、云浏览器、截图与结构化提取 API（一把 key 通用额度池），免费档每月 1,000 credits（数据中心 IP 抓取 1 credit/页、JS 渲染 +5），不用绑卡；SOC 2 Type II / ISO 27001 | 长期 | [定价页](https://scrapfly.io/pricing) |
 | ZenRows | 网页抓取/提取/爬取 API（西班牙公司，2021 年成立），免费档每月 5,000 credits（普通页 1 credit、JS 渲染 5、强防护页 25），5 并发，不用绑卡；免费档不含云浏览器与住宅代理 | 长期 | [定价页](https://zenrows.com/pricing) |
+| Treg Free | AI Agent工具API聚合（澳洲Superdesign运营、开源），一key免卡每天350次免费调用、50次/时，含X/B站/抖音/微博/Reddit搜索、网页搜索抓取、公司融资背景查询；`:free`到限停不转付费，另送$1注册金 | 长期 | [免费页](https://treg.to/free) |
 
 ## 模型与推理
 
