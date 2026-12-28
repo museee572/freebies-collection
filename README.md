@@ -64,6 +64,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Cartesia | 语音 AI API（TTS/STT，Sonic 模型支持中文等 44 种语言、低延迟），免费档每月 20,000 credits（TTS 约 2 万字符/月），不用绑卡；免费档无商用授权，商用需 Pro（$5/月起） | 长期 | [定价页](https://cartesia.ai/pricing) |
 | Speechify API | 文字转语音 API（Simba 模型，Simba 3.5 支持 48 种语言），免费档每月 500,000 字符（Simba 3.5 为 333,000 字符），不用绑卡，含商用授权，用完暂停至下月 | 长期 | [定价页](https://speechify.ai/pricing) |
 | Bland Speech | 文字转语音 API（Bland 自研模型，2023 年创立、累计融资超 $100M），新账号送 50,000 字符免费额度、额度不过期，之后 $0.04/千字符按量付费 | 长期 | [官网](https://www.bland.ai/speech) |
+| Éist | 文字转语音 API（爱尔兰电子书朗读应用团队自营 GPU，无付费档），邮箱注册免卡，每天最多 10 小时生成音频（首 1 小时保底、其余按服务余量释放），48 个音色含中文，OpenAI 兼容接口，含商用授权（公开产品需标注来源、音频文件带标识勿去除）；文本仅内存处理、不落盘不训练，服务为尽力而为、关停提前 30 天通知 | 长期 | [官方说明](https://eist.app/blog/free-text-to-speech-api) |
 | 蚂蚁数科DTMaaS | 大模型聚合API（DeepSeek/Kimi/Qwen等），免费1000 Credits，填邀请码`EGZFCM9N`得2000，免卡 | 长期 | [邀请注册](https://maas.antdigital.com/invite/EGZFCM9N) |
 | Sakana Code | 日本 Sakana AI 编程智能体（开源），从 Sakana Code 登录 API 平台送 $10 额度（默认 Fugu Max v2 模型），新老账号均可、每号一次，限前 5,000 个账号，额度到账后 1 个月有效 | 2027-01-31 | [官网](https://sakana.ai/code/) |
 
