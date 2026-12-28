@@ -95,6 +95,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Replicas | 云端编码 Agent 沙箱（Claude Code、Codex、Cursor 等跑在隔离 Linux VM），新组织送 $100 用量、无需绑卡、无时间限制；模型费用不含，需自带 Claude/OpenAI 账号或 API key | 长期 | [定价页](https://replicas.dev/pricing) |
 | Steel | AI Agent 云浏览器基础设施，免费 Launch 档一次性送 $30 额度（浏览器 $0.10/小时），不用绑卡 | 长期 | [定价页](https://steel.dev/pricing) |
 | Prized | 免费计算：新号送 $30、不用绑卡（每人一次，重复注册无额度）；2核4G 24小时约 $25/月，$30约够5周，免费额度机器闲置30分钟自动暂停；SSH加密隧道接入，SOC 2 认证中 | 长期 | [官网](https://prized.dev/) |
+| Runta | AI Agent云端运行时（a16z领投$20M种子），注册送$50额度免绑卡，试用上限32 vCPU/64 GiB，2核4G约跑300小时；额度只抵用量不能买月包，用完停不自动扣费，暂停收内存+磁盘、关机只收磁盘 | 长期 | [定价页](https://runta.com/pricing/) |
 | Kamatera | 云服务器 30 天免费试用：1 台配置最高 $100 的服务器（NVMe SSD、1TB 进出流量），需绑卡（限额内不扣费，试用结束前删机免自动收费）；1995 年成立的老牌云厂商，25 个数据中心含香港/东京/新加坡 | 长期 | [免费试用](https://www.kamatera.com/free-trial/) |
 | T Cloud Public | 德国电信旗下欧洲主权云（原 Open Telekom Cloud），新签约送 €250 起步额度（券码 `4UTCP250`），额度签约后 2 个月过期、无最低合约期；面向欧洲企业客户、需签约填公司资料，个人未必能开 | 2026-12-31 | [定价页](https://t-cloud-public.com/en/prices) |
 | UpCloud | 云服务器试用：标准7天€10、上限2核4G，促销码`boost500`30天$500（以账户显示为准），需绑卡预授权€0-1；芬兰2011年老牌，ISO27001认证，临时开机器够用 | 长期 | [官网](https://upcloud.com/) |
