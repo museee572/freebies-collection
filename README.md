@@ -37,6 +37,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Scrapfly | 网页抓取、云浏览器、截图与结构化提取 API（一把 key 通用额度池），免费档每月 1,000 credits（数据中心 IP 抓取 1 credit/页、JS 渲染 +5），不用绑卡；SOC 2 Type II / ISO 27001 | 长期 | [定价页](https://scrapfly.io/pricing) |
 | ZenRows | 网页抓取/提取/爬取 API（西班牙公司，2021 年成立），免费档每月 5,000 credits（普通页 1 credit、JS 渲染 5、强防护页 25），5 并发，不用绑卡；免费档不含云浏览器与住宅代理 | 长期 | [定价页](https://zenrows.com/pricing) |
 | Treg Free | AI Agent工具API聚合（澳洲Superdesign运营、开源），一key免卡每天350次免费调用、50次/时，含X/B站/抖音/微博/Reddit搜索、网页搜索抓取、公司融资背景查询；`:free`到限停不转付费，另送$1注册金 | 限时免费 | [免费页](https://treg.to/free) |
+| Firmable | B2B公司与联系人数据API/MCP（旧金山+墨尔本，AirTree领投A轮，ISO 27001），注册送$100额度（400 credits，约400个公司/人物档案或1万次Decisions问答），每月1号再送$10（40 credits，月末清零），不用绑卡；搜索免费，档案1 credit/个只收一次 | 长期 | [定价页](https://developer.firmable.ai/pricing) |
 
 ## 模型与推理
 
@@ -121,6 +122,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | HyperFrames Studio | HeyGen 出品的 AI 视频剪辑（开源框架 Apache 2.0），免费档开局送 5,000 credits、每月 3 条 AI 视频片段、本地导出不限量，不用绑卡；云端导出与去背景需 Pro | 长期 | [定价页](https://hyperframes.studio/pricing) |
 | Runway | AI 视频/图像生成，免费档一次性送 125 credits、永不过期不刷新（Gen-4.5 约 12 credits/秒，够试约 10 秒），5GB 存储，不用绑卡 | 长期 | [定价页](https://runwayml.com/en/pricing) |
 | Twilio Voice AI Hackathon | Devpost 线上黑客松，注册参赛者可申请 $25 Twilio 优惠码（每人一码、先到先得，限用于黑客松项目；试用账号升级时兑换，试用注册不用绑卡），申请截止 2027-01-22 12:00 PT，码 2027-01-25 过期 | 2027-01-22 | [活动页](https://twilio.devpost.com/) |
+| Google Vids | Google AI视频生成，个人Google账号或Workspace账号可免费生成最多25条AI视频（Omni 2.1 Flash + Lyria 3.5），不用付费AI计划，从vids.new进入 | 2027-01-31 | [官方公告](https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/) |
 
 
 
