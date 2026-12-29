@@ -69,7 +69,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Éist | 文字转语音 API（爱尔兰电子书朗读应用团队自营 GPU，无付费档），邮箱注册免卡，每天最多 10 小时生成音频（首 1 小时保底、其余按服务余量释放），48 个音色含中文，OpenAI 兼容接口，含商用授权（公开产品需标注来源、音频文件带标识勿去除）；文本仅内存处理、不落盘不训练，服务为尽力而为、关停提前 30 天通知 | 长期 | [官方说明](https://eist.app/blog/free-text-to-speech-api) |
 | 蚂蚁数科DTMaaS | 大模型聚合API（DeepSeek/Kimi/Qwen等），免费1000 Credits，填邀请码`EGZFCM9N`得2000，免卡 | 长期 | [邀请注册](https://maas.antdigital.com/invite/EGZFCM9N) |
 | Sakana Code | 日本 Sakana AI 编程智能体（开源），从 Sakana Code 登录 API 平台送 $10 额度（默认 Fugu Max v2 模型），新老账号均可、每号一次，限前 5,000 个账号，额度到账后 1 个月有效 | 2027-01-31 | [官网](https://sakana.ai/code/) |
-| Databricks | 数据与AI平台14天免费试用最高$400额度免绑卡，可抵Foundation Model Serving模型API（OpenAI兼容，需进workspace建endpoint），开源模型含GLM-5.4/Kimi K3.1 Pro/DeepSeek V4.1 Flash/Qwen 3.5，按DBU计费约GLM $1.40/$4.40每百万token；闭源Claude/GPT/Gemini走ADI服务价格不公开；别走AWS Marketplace路（试用完自动转按量付费），官网Express注册 | 长期 | [试用页](https://www.databricks.com/try-databricks) |
+| Databricks | 数据与AI平台14天免费试用最高$400额度免绑卡，可抵Foundation Model Serving模型API（OpenAI兼容，pay-per-token端点预置在Serving/AI Gateway不用自建）；实测试用workspace只有开源模型（GLM/Kimi/DeepSeek/Qwen/Llama等），官方清单里的闭源Claude/GPT/Gemini旗舰在AI网关里没有、开不了；别走AWS Marketplace路（试用完自动转按量付费），官网Express注册 | 长期 | [试用页](https://www.databricks.com/try-databricks) |
 
 ## 云计算与部署
 
