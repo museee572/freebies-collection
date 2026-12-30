@@ -84,6 +84,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Apply.build | 免费计算：0.5 vCPU / 512MB / 5GB，部署 GitHub 应用，免卡 | 长期 | [官网](https://apply.build/pricing) |
 | DCDeploy | 免费计算：1 核 / 512MB 实例，支持 Docker 部署，每月 1TB 出站流量 | 长期 | [官网](https://dcdeploy.com/pricing) |
 | Railway | 免费计算：每月 $5 用量，单服务最高 1 vCPU / 512MB，含数据库，空闲休眠，免卡 | 长期 | [官网](https://railway.com/pricing) |
+| MoorHost | Railway 同类 PaaS：免费档每月 $5 用量（前两月 $10），2 项目、单服务 1 vCPU / 512MB / 1GB 盘，含数据库，15 分钟空闲休眠，法兰克福 AWS，免卡 | 长期 | [官网](https://moorhost.com/) |
 | Hugging Face | 免费计算：Spaces 托管模型/应用（CPU 基础档），另有免费推理额度，免卡 | 长期 | [官网](https://huggingface.co/) |
 | Clever Cloud | 免费计算：注册送额度，自动部署/扩缩，开发版 PostgreSQL 免费，免卡 | 长期 | [官网](https://www.clever.cloud/pricing) |
 | SnapDeploy | 免费计算：4 个容器（0.25 vCPU / 512MB），每月 100 小时，空闲休眠，免卡 | 长期 | [官网](https://snapdeploy.dev/pricing) |
