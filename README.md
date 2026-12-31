@@ -71,6 +71,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Sakana Code | 日本 Sakana AI 编程智能体（开源），从 Sakana Code 登录 API 平台送 $10 额度（默认 Fugu Max v2 模型），新老账号均可、每号一次，限前 5,000 个账号，额度到账后 1 个月有效 | 2027-01-31 | [官网](https://sakana.ai/code/) |
 | StepFun StepUp Hackathon | 阶跃星辰全球线上黑客松（2026-12-29 至 2027-01-08，用 Step Code + Step 5 做 Agents/游戏/插件），最多接收 100 名参与者，每位入选者送 $50 Step 5 API 额度（报名申请、入选才有，非报名即得）；报名 2027-01-01 07:00 PT 截止 | 2027-01-01 | [报名表](https://forms.gle/6SVdmZxVhqxyui4b6) |
 | Databricks | 【避坑】14天试用最高$400额度免绑卡，但实测AI网关只有Qwen3.5/GPT OSS/Llama/Gemma等开源小模型，官方清单的闭源Claude/GPT/Gemini旗舰开不了，GLM/Kimi也不露面；界面像迷宫，400刀是噱头，不值得折腾 | 长期 | [试用页](https://www.databricks.com/try-databricks) |
+| Runware | 生成式AI推理API（图像/视频/音频/3D/LLM一把key），初创计划申请制：最高送$1,000额度、审核定额，额度不过期、全平台模型可用；需已上线产品+公司域名邮箱（Gmail不行），申请时不用先注册账号 | 长期 | [初创计划](https://runware.ai/startup-program) |
 
 ## 云计算与部署
 
@@ -106,6 +107,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | UpCloud | 云服务器试用：标准7天€10、上限2核4G，促销码`boost500`30天$500（以账户显示为准），需绑卡预授权€0-1；芬兰2011年老牌，ISO27001认证，临时开机器够用 | 长期 | [官网](https://upcloud.com/) |
 | AgentPhone | 美国VoIP号码API，注册送$5额度免卡，开号$3/月（剩$2），入站短信/来电可接，VoIP号部分平台拒收验证码 | 长期 | [官网](https://agentphone.ai/) |
 | ABLENET VPS | 日本老牌 VPS，生产环境免费试用 10 天（Linux/Windows 均可，支持 Docker、Python、Dify/n8n 等自托管），需登记信用卡，10 天内解约完全免费、到期自动解约不自动续费 | 长期 | [免费试用](https://ablenet.jp/vps/trial.html) |
+| ReadyServer | 新加坡主机商（2015年成立），东京/香港/新加坡 VPS 新用户免费积分：下载App注册、按App公告栏指引领积分，官方称最长约两周、每周限50名先到先得；基础档1核4G/100GB NVMe、1积分/小时，不限流量；关机仍扣分、删除VPS才停 | 长期 | [官网](https://readyserver.sg/vps-hosting) |
 | Civo | 英国云厂商（伦敦，2018 年前后成立），新账号绑卡送 $250 额度，注册后 21 天内绑卡领取、到账后 31 天有效，可用于 CPU/GPU 实例与 Kubernetes；额度过期后按量付费，记得删机 | 长期 | [官方 FAQ](https://civo.com/docs/faq) |
 | Kaggle | Google 旗下数据科学平台，Notebooks 免费 GPU 每周约 30 小时配额（官方口径、随资源浮动），免卡，适合跑训练/推理实验 | 长期 | [官方文档](https://kaggle.com/docs/efficient-gpu-usage) |
 | OVHcloud | 法国老牌云厂商（欧洲上市），Public Cloud 首个项目送 $200 额度、1 个月有效，可开云服务器/GPU/Kubernetes；需先绑支付方式，额度用完自动按量扣费，记得删项目 | 长期 | [免费试用](https://www.ovhcloud.com/asia/public-cloud/free-trial/) |
