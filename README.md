@@ -113,6 +113,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | OVHcloud | 法国老牌云厂商（欧洲上市），Public Cloud 首个项目送 $200 额度、1 个月有效，可开云服务器/GPU/Kubernetes；需先绑支付方式，额度用完自动按量扣费，记得删项目 | 长期 | [免费试用](https://www.ovhcloud.com/asia/public-cloud/free-trial/) |
 | Akamai Cloud（原 Linode） | 新客户送 $100 额度、激活后 60 天有效，可开云服务器（GPU 除外），有东京/大阪区；需绑支付方式验证，试用期内不扣费，额度过期不结转，准备好再注册别提前烧倒计时 | 长期 | [官网](https://www.akamai.com/cloud) |
 | 阿里云PAI | 新用户免费GPU：DSW每月250计算时连发3月（A10 24G约35小时/月），DLC训练100计算时，EAS部署500元抵扣金；实名新用户一次、先领后建实例，超额转按量扣费记得关机 | 长期 | [试用中心](https://free.aliyun.com/) |
+| RunPod | GPU云（2022年成立、累计融资$122M），初创计划申请制：融资不足$1M的Starter档送$1,000额度（Pods/Serverless/Clusters/Storage通用、发放后1年过期）；需真实公司、公司域名邮箱与真实GPU负载，审核制，已有客户不能领Starter档，申请时不用先注册账号 | 长期 | [初创计划](https://www.runpod.io/startup-program) |
 
 ## 其他福利
 
@@ -128,6 +129,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Runway | AI 视频/图像生成，免费档一次性送 125 credits、永不过期不刷新（Gen-4.5 约 12 credits/秒，够试约 10 秒），5GB 存储，不用绑卡 | 长期 | [定价页](https://runwayml.com/en/pricing) |
 | Twilio Voice AI Hackathon | Devpost 线上黑客松，注册参赛者可申请 $25 Twilio 优惠码（每人一码、先到先得，限用于黑客松项目；试用账号升级时兑换，试用注册不用绑卡），申请截止 2027-01-22 12:00 PT，码 2027-01-25 过期 | 2027-01-22 | [活动页](https://twilio.devpost.com/) |
 | Google Vids | Google AI视频生成，个人Google账号或Workspace账号可免费生成最多25条AI视频（Omni 2.1 Flash + Lyria 3.5），不用付费AI计划，从vids.new进入 | 2027-01-31 | [官方公告](https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/) |
+| SunnyHacks Jan 2027 | Devpost线上黑客松（2027-01-25开赛、01-31交稿），每位参赛者发赞助商权益码：Tavily搜索API 8,000 credits（约$64、限150份）、.xyz域名首年免费（限150份）、Agentboxd Builder计划1个月等；报名免费，权益码开赛时发放，限量份尽早报名 | 2027-01-31 | [活动页](https://sunnyhacks-jan-2027.devpost.com) |
 
 
 
