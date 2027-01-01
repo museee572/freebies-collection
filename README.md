@@ -72,6 +72,9 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | StepFun StepUp Hackathon | 阶跃星辰全球线上黑客松（2026-12-29 至 2027-01-08，用 Step Code + Step 5 做 Agents/游戏/插件），最多接收 100 名参与者，每位入选者送 $50 Step 5 API 额度（报名申请、入选才有，非报名即得）；报名 2027-01-01 07:00 PT 截止 | 2027-01-01 | [报名表](https://forms.gle/6SVdmZxVhqxyui4b6) |
 | Databricks | 【避坑】14天试用最高$400额度免绑卡，但实测AI网关只有Qwen3.5/GPT OSS/Llama/Gemma等开源小模型，官方清单的闭源Claude/GPT/Gemini旗舰开不了，GLM/Kimi也不露面；界面像迷宫，400刀是噱头，不值得折腾 | 长期 | [试用页](https://www.databricks.com/try-databricks) |
 | Runware | 生成式AI推理API（图像/视频/音频/3D/LLM一把key），初创计划申请制：最高送$1,000额度、审核定额，额度不过期、全平台模型可用；需已上线产品+公司域名邮箱（Gmail不行），申请时不用先注册账号 | 长期 | [初创计划](https://runware.ai/startup-program) |
+| Gradium | 语音AI API（TTS/STT/克隆，Kyutai团队分拆、种子轮$70M扩至$100M、NVIDIA参投），初创计划申请制：入选送6个月M计划免费、54M credits（官方称价值$2,000+，约1,200小时TTS）；另有Free档每月45k credits | 长期 | [初创计划](https://gradium.ai/startups) |
+| Murf AI | 文字转语音API（2020年创立、融资$11.5M、SOC 2 Type II），初创孵化计划申请制：送$1,500 credits/3个月；资格为成立2年内、10人以下、有官网与有效用例 | 长期 | [初创计划](https://murf.ai/startup-program) |
+| fal | 生成式媒体推理API，欧洲/亚洲初创计划申请制：审核通过送$1,000额度起、月消费达标升至$5,000；需生成式媒体为产品核心+真实用户/traction或机构投资背书，通常有简短intro call核定额度，每家公司每3个月可申请一次 | 长期 | [初创计划](https://fal.ai/startup-program) |
 
 ## 云计算与部署
 
@@ -114,6 +117,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Akamai Cloud（原 Linode） | 新客户送 $100 额度、激活后 60 天有效，可开云服务器（GPU 除外），有东京/大阪区；需绑支付方式验证，试用期内不扣费，额度过期不结转，准备好再注册别提前烧倒计时 | 长期 | [官网](https://www.akamai.com/cloud) |
 | 阿里云PAI | 新用户免费GPU：DSW每月250计算时连发3月（A10 24G约35小时/月），DLC训练100计算时，EAS部署500元抵扣金；实名新用户一次、先领后建实例，超额转按量扣费记得关机 | 长期 | [试用中心](https://free.aliyun.com/) |
 | RunPod | GPU云（2022年成立、累计融资$122M），初创计划申请制：融资不足$1M的Starter档送$1,000额度（Pods/Serverless/Clusters/Storage通用、发放后1年过期）；需真实公司、公司域名邮箱与真实GPU负载，审核制，已有客户不能领Starter档，申请时不用先注册账号 | 长期 | [初创计划](https://www.runpod.io/startup-program) |
+| Phala | 机密计算云（CVM/GPU TEE/隐私模型API），初创计划申请制：最高送$1,000额度、不占股、目标48小时审核；面向全球pre-seed至A轮隐私/可验证AI团队，原型可申、无需TEE经验，额度有效期未公布 | 长期 | [初创计划](https://phala.com/startup-program) |
 
 ## 其他福利
 
