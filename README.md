@@ -38,6 +38,7 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | ZenRows | 网页抓取/提取/爬取 API（西班牙公司，2021 年成立），免费档每月 5,000 credits（普通页 1 credit、JS 渲染 5、强防护页 25），5 并发，不用绑卡；免费档不含云浏览器与住宅代理 | 长期 | [定价页](https://zenrows.com/pricing) |
 | Treg Free | AI Agent工具API聚合（澳洲Superdesign运营、开源），一key免卡每天350次免费调用、50次/时，含X/B站/抖音/微博/Reddit搜索、网页搜索抓取、公司融资背景查询；`:free`到限停不转付费，另送$1注册金 | 限时免费 | [免费页](https://treg.to/free) |
 | Firmable | B2B公司与联系人数据API/MCP（旧金山+墨尔本，AirTree领投A轮，ISO 27001），注册送$100额度（400 credits，约400个公司/人物档案或1万次Decisions问答），每月1号再送$10（40 credits，月末清零），不用绑卡；搜索免费，档案1 credit/个只收一次 | 长期 | [定价页](https://developer.firmable.ai/pricing) |
+| Linkup | 搜索API（2024巴黎、€3M种子+$10M，SOC 2 Type II/ISO 27001），企业邮箱注册送$20/月自动补满（约4,000次标准搜索）；初创申请最高$20,000一次性额度 | 长期 | [初创计划](https://linkup.so/startups) |
 
 ## 模型与推理
 
@@ -75,6 +76,10 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | Gradium | 语音AI API（TTS/STT/克隆，Kyutai团队分拆、种子轮$70M扩至$100M、NVIDIA参投），初创计划申请制：入选送6个月M计划免费、54M credits（官方称价值$2,000+，约1,200小时TTS）；另有Free档每月45k credits | 长期 | [初创计划](https://gradium.ai/startups) |
 | Murf AI | 文字转语音API（2020年创立、融资$11.5M、SOC 2 Type II），初创孵化计划申请制：送$1,500 credits/3个月；资格为成立2年内、10人以下、有官网与有效用例 | 长期 | [初创计划](https://murf.ai/startup-program) |
 | fal | 生成式媒体推理API，欧洲/亚洲初创计划申请制：审核通过送$1,000额度起、月消费达标升至$5,000；需生成式媒体为产品核心+真实用户/traction或机构投资背书，通常有简短intro call核定额度，每家公司每3个月可申请一次 | 长期 | [初创计划](https://fal.ai/startup-program) |
+| Rime AI | TTS语音API（2022旧金山、$24M Series A M13领投，SOC 2 Type II），Free档每月$50用量月月续（约1,000-1,600分钟TTS），免卡；不支持中文，英文配音/语音agent用 | 长期 | [定价页](https://rime.ai/pricing) |
+| ElevenLabs | TTS语音AI头部（$500M轮估值$11B口径），初创Grant申请制送33,000,000字符/12个月（官方估值$5,500+，含TTS/STT/克隆）；需企业邮箱+产品叙事，不要求外部融资（第三方口径） | 长期 | [初创Grant](https://elevenlabs.io/startup-grants) |
+| LiveKit | 实时语音/视频基础设施（$100M Series C，SOC 2 Type II），初创计划约$23K总值：$10K云额度+7家推理伙伴各$1K（含Gradium/Rime等TTS）+Scale档一年；需<50人、融资<$5M、语音为产品核心+公开网站 | 长期 | [初创计划](https://livekit.com/startups) |
+| Zoom AI Launchpad | Zoom旗下AI Services（上市公司），申请最高$150,000平台额度（STT/翻译/摘要/语音生成，分档口径未官网核），名额有限 | 长期 | [Launchpad](https://zoom.ai/ai-launchpad) |
 
 ## 云计算与部署
 
@@ -118,6 +123,13 @@ MIT 许可，欢迎提 issue 纠错过期条目。
 | 阿里云PAI | 新用户免费GPU：DSW每月250计算时连发3月（A10 24G约35小时/月），DLC训练100计算时，EAS部署500元抵扣金；实名新用户一次、先领后建实例，超额转按量扣费记得关机 | 长期 | [试用中心](https://free.aliyun.com/) |
 | RunPod | GPU云（2022年成立、累计融资$122M），初创计划申请制：融资不足$1M的Starter档送$1,000额度（Pods/Serverless/Clusters/Storage通用、发放后1年过期）；需真实公司、公司域名邮箱与真实GPU负载，审核制，已有客户不能领Starter档，申请时不用先注册账号 | 长期 | [初创计划](https://www.runpod.io/startup-program) |
 | Phala | 机密计算云（CVM/GPU TEE/隐私模型API），初创计划申请制：最高送$1,000额度、不占股、目标48小时审核；面向全球pre-seed至A轮隐私/可验证AI团队，原型可申、无需TEE经验，额度有效期未公布 | 长期 | [初创计划](https://phala.com/startup-program) |
+| Anyscale | Ray原班人马（累计融资约$260M口径），新账号送$100可跑CPU/GPU（约176 T4小时），工作邮箱最高$500条件未公布；绑卡/过期官网未明示，领前确认、耗尽按量付费防实扣 | 长期 | [定价页](https://www.anyscale.com/pricing) |
+| AMD Instinct Developer Cloud | AMD官方开发者计划，送$100约50小时Instinct GPU跑推理/微调，另有Token Lab API点数；激活后30天过期，要用GPU时再激活 | 长期 | [开发者云](https://developer.amd.com/cloud-credit/) |
+| Neon | Postgres数据库（2025被Databricks收购），免费档免卡长期：100项目、每项目100 CU-hrs/月、1GB存储，超限暂停不扣费 | 长期 | [定价页](https://neon.com/pricing) |
+| Cloudflare for Startups | 上市大厂，Tier3自筹档申请$10,000/年抵Workers/R2/D1等用量（Workers AI自2026-12-01不抵）；须营利科技产品+公开网站，个人项目排除 | 长期 | [初创计划](https://www.cloudflare.com/startups/) |
+| MongoDB for Startups | 上市大厂，Atlas额度最高$15,000+Voyage AI token，按阶段定额；需≤7年、Series B前、官网+LinkedIn | 长期 | [初创计划](https://www.mongodb.com/solutions/startups) |
+| Vonage for Startups | Ericsson子公司（SOC 2 Type II），申请最高$75,000短信/语音/号码API额度；Pre-Seed至Series A、成立<5年+公司网站企业邮箱，表单2027-01-05重开 | 长期 | [初创计划](https://developer.vonage.com/en/startups) |
+| Adobe for Startups | 上市大厂2026-11新推，1年免费Firefly Pro Plus+Acrobat Studio+Semrush；成立<5年、融资<$15M+公司网站企业邮箱 | 长期 | [初创计划](https://business.adobe.com/solutions/startups.html) |
 
 ## 其他福利
 
